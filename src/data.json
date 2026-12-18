@@ -1,0 +1,1837 @@
+[
+ {
+  "t": "Lenguaje como acto de construcción de la realidad",
+  "qs": [
+   {
+    "q": "Según el tema, ¿cuál de los siguientes NO figura entre los factores que influyen en la construcción de la realidad?",
+    "o": [
+     "Las emociones del momento",
+     "La memoria y las experiencias previas de la persona",
+     "El acceso directo a la realidad en bruto"
+    ],
+    "a": 2,
+    "x": "El tema parte justo de lo contrario: no accedemos a la realidad en bruto, sino a una versión mediada. Las emociones del momento y la memoria con las experiencias previas sí aparecen en la lista, junto a las percepciones parciales, las creencias y el lenguaje."
+   },
+   {
+    "q": "El constructivismo sostiene que la realidad es una construcción activa. ¿Qué matiz introduce el tema al afirmar que «no todo vale»?",
+    "o": [
+     "Que como sociedad se alcanzan consensos con normas morales compartidas",
+     "Que existe una realidad objetiva que actúa como límite último",
+     "Que la construcción del terapeuta prevalece sobre la del paciente"
+    ],
+    "a": 0,
+    "x": "El límite que marca el tema es social: hemos llegado a acuerdos y normas morales compartidas que permiten el funcionamiento social. Recurrir a una realidad objetiva como límite sería volver al realismo, que es justo la postura que el constructivismo critica."
+   },
+   {
+    "q": "Un paciente repite «siempre fallo en todo» y la psicóloga le ayuda a reformularlo como «últimamente me cuesta». Según el tema, ¿qué está ocurriendo?",
+    "o": [
+     "Se descubre la verdad objetiva que subyacía a su queja",
+     "Se edita su narrativa al cambiar el enfoque y el significado",
+     "Se produce un cambio de paradigma en el sentido descrito por Kuhn"
+    ],
+    "a": 1,
+    "x": "Las narrativas personales se pueden editar: al cambiar el enfoque cambia el significado, y el tema usa precisamente este ejemplo. El cambio de paradigma de Kuhn se refiere a la ciencia y a la psicoterapia como disciplina, no a la historia que alguien se cuenta sobre sí mismo."
+   },
+   {
+    "q": "¿Qué emparejamiento entre metáfora dominante y modelo terapéutico recoge el tema?",
+    "o": [
+     "Energía con el cognitivismo e información con el psicoanálisis",
+     "Sistemas con el psicoanálisis y energía con la terapia familiar",
+     "Información con el cognitivismo y sistemas con la terapia familiar"
+    ],
+    "a": 2,
+    "x": "El tema asocia la energía al psicoanálisis, la información al cognitivismo y los sistemas a la terapia familiar. Las otras combinaciones usan metáforas que sí aparecen en el tema, pero cruzadas con el modelo equivocado."
+   },
+   {
+    "q": "Según el planteamiento de Kuhn recogido en el tema, ¿qué provoca un cambio de paradigma en psicoterapia?",
+    "o": [
+     "Un hecho que el paradigma dominante no puede resolver",
+     "La acumulación de evidencia que confirma el paradigma vigente",
+     "La co-construcción de significados entre terapeuta y paciente"
+    ],
+    "a": 0,
+    "x": "Para Kuhn, cuando aparece un hecho que el paradigma dominante no puede resolver, se pasa a otro distinto para darle respuesta. La co-construcción de significados es una idea constructivista sobre la relación terapéutica, no el motor del cambio de paradigma."
+   },
+   {
+    "q": "¿Cuál de estas ideas NO forma parte de la postura realista tal como la presenta el tema?",
+    "o": [
+     "El observador puede conocer la realidad sin influir en ella",
+     "En terapia hay diagnósticos correctos o incorrectos",
+     "El observador participa activamente en lo que conoce"
+    ],
+    "a": 2,
+    "x": "Que el observador participe activamente en lo que conoce es una tesis del constructivismo, no del realismo. El realismo defiende que se puede conocer la realidad tal como es sin influir en ella y que hay diagnósticos correctos o incorrectos."
+   },
+   {
+    "q": "Un terapeuta asume que sus preguntas, sus gestos y sus teorías influyen en lo que el paciente le cuenta. ¿Qué idea del tema refleja mejor esa postura?",
+    "o": [
+     "El terapeuta es un experto neutral que descubre el problema",
+     "La terapia es un sistema relacional, no un análisis desde afuera",
+     "El conocimiento terapéutico es un reflejo fiel del mundo"
+    ],
+    "a": 1,
+    "x": "Al criticar al observador independiente, el tema afirma que el terapeuta no es invisible ni neutral, porque sus palabras influyen en el relato. Por eso la terapia es un sistema relacional. El experto neutral que descubre el problema corresponde a la visión realista."
+   },
+   {
+    "q": "Al poner nombre a un síntoma, el terapeuta observa que el paciente empieza a verse a sí mismo de otra manera. ¿Qué idea del tema ilustra mejor este efecto?",
+    "o": [
+     "El surgimiento de realidades interpretadas y del multiverso",
+     "El cambio de paradigma descrito por Kuhn",
+     "El principio de incertidumbre de Heisenberg aplicado a la terapia"
+    ],
+    "a": 2,
+    "x": "El tema pone este ejemplo al hablar de Heisenberg: al intervenir, el terapeuta cambia la experiencia del paciente y la observación es siempre intervención. El multiverso, en cambio, se refiere a que cada persona vive una realidad subjetiva distinta."
+   },
+   {
+    "q": "Según la idea de multiverso que recoge el tema, ¿qué afirmación es correcta?",
+    "o": [
+     "Cada persona vive una realidad subjetiva y algunas pesan más que otras",
+     "Cada persona vive una realidad subjetiva y todas tienen el mismo peso",
+     "Hay una única realidad psicológica que cada persona percibe distorsionada"
+    ],
+    "a": 0,
+    "x": "El multiverso plantea que cada individuo vive en una realidad subjetiva distinta, pero el tema añade que algunas tienen más peso, como la del paciente en su vida cotidiana. Decir que todas pesan lo mismo elimina justo ese matiz."
+   },
+   {
+    "q": "¿Con qué autores vincula el tema el constructivismo radical, entendido como conocimiento como invención?",
+    "o": [
+     "Berger, Luckmann y Maturana",
+     "Maturana, Von Foerster y Varela",
+     "Kuhn, Varela y Von Foerster"
+    ],
+    "a": 1,
+    "x": "El tema atribuye el constructivismo radical a Maturana, Von Foerster y Varela. Berger y Luckmann son los autores del construccionismo social, centrado en el lenguaje, la cultura y la comunidad, y Kuhn aparece por los cambios de paradigma."
+   },
+   {
+    "q": "¿Qué destaca el construccionismo social, frente al constructivismo radical, según el tema?",
+    "o": [
+     "La importancia del lenguaje, la cultura y la comunidad",
+     "El conocimiento como invención del observador",
+     "El acceso del observador a una realidad sin mediación"
+    ],
+    "a": 0,
+    "x": "El construccionismo social de Berger y Luckmann subraya el papel del lenguaje, la cultura y la comunidad. Entender el conocimiento como invención es la seña del constructivismo radical de Maturana, Von Foerster y Varela."
+   },
+   {
+    "q": "¿Cuál de estas afirmaciones NO es uno de los principios básicos del enfoque postmoderno?",
+    "o": [
+     "Bajo las interpretaciones hay verdades esenciales",
+     "El lenguaje crea y organiza la realidad",
+     "La experiencia se mantiene a través de las narrativas"
+    ],
+    "a": 0,
+    "x": "El cuarto principio dice lo contrario: no hay verdades esenciales, solo interpretaciones. Que el lenguaje crea y organiza la realidad y que la experiencia se mantiene a través de narrativas sí son principios del enfoque postmoderno."
+   },
+   {
+    "q": "En la terapia narrativa descrita en el tema, ¿cómo se produce el cambio?",
+    "o": [
+     "Mediante la aplicación de protocolos técnicos estandarizados",
+     "A través del diálogo y la co-construcción de significados",
+     "Cuando el terapeuta revela al paciente la verdad de su problema"
+    ],
+    "a": 1,
+    "x": "En las narrativas en psicoterapia, el terapeuta es un experto conversacional y el cambio ocurre a través del diálogo y la co-construcción de significados. Revelar la verdad del problema sería la lógica realista del experto que descubre."
+   },
+   {
+    "q": "Según el tema, ¿qué implica asumir que el lenguaje y la comunicación construyen realidades?",
+    "o": [
+     "Dejar fuera el contexto cultural para no sesgar la interpretación",
+     "Priorizar la verdad del terapeuta como referencia común del proceso",
+     "Respetar la narrativa del paciente frente a la verdad del terapeuta"
+    ],
+    "a": 2,
+    "x": "Entre las implicaciones, el tema cita el respeto por la narrativa del paciente frente a la verdad del terapeuta. Dejar fuera el contexto cultural es un error, porque el texto pide reconocer el contexto cultural y social, incluidos el género, el poder y la etnia."
+   },
+   {
+    "q": "¿Cuál de estas conclusiones NO aparece en el cierre del tema sobre el constructivismo?",
+    "o": [
+     "El terapeuta acompaña, no impone narrativas",
+     "La integración de modelos exige protocolos más rígidos",
+     "La terapia es conversación, no intervención técnica rígida"
+    ],
+    "a": 1,
+    "x": "El cierre afirma que el constructivismo facilita una integración terapéutica más flexible, no más rígida. Que el terapeuta acompaña sin imponer narrativas y que la terapia es conversación sí son conclusiones del tema."
+   },
+   {
+    "q": "Una crítica señala que la capacidad del constructivismo para generar nuevos significados en la relación terapéutica choca con la posibilidad de reproducir procesos y resultados. ¿De qué crítica se trata?",
+    "o": [
+     "Generatividad frente a replicabilidad",
+     "Dificultad para estandarizar las intervenciones",
+     "Falta de evidencia empírica sólida"
+    ],
+    "a": 0,
+    "x": "La generatividad, que los constructivistas valoran, entra en conflicto con la replicabilidad porque procesos y resultados varían mucho entre personas y contextos. La dificultad para estandarizar se refiere a fijar protocolos comunes, no a esa tensión entre generar significados y reproducir resultados."
+   },
+   {
+    "q": "Una investigadora objeta que, al interpretar y co-construir desde sus propios valores y creencias, el terapeuta compromete la objetividad y la consistencia del trabajo clínico. ¿Qué crítica formula?",
+    "o": [
+     "Riesgo de relativismo",
+     "Interpretación excesiva de la cooperación terapéutica",
+     "Subjetividad y sesgo del terapeuta"
+    ],
+    "a": 2,
+    "x": "Esta crítica advierte que los marcos de referencia, valores y creencias del terapeuta pueden sesgar la comprensión del cliente y la dirección del proceso. El riesgo de relativismo apunta a otra cosa: llevar al extremo la idea de que cada persona construye su propia realidad."
+   },
+   {
+    "q": "Según el tema, ¿qué consecuencia tendría llevar al extremo la idea de que cada persona construye su propia realidad?",
+    "o": [
+     "Minimizar los criterios objetivos de salud mental",
+     "Reforzar la necesidad de intervenciones estandarizadas",
+     "Mejorar la medición de las transformaciones narrativas"
+    ],
+    "a": 0,
+    "x": "La crítica del riesgo de relativismo advierte que esa postura podría minimizar los criterios objetivos de salud mental y también la necesidad de intervenciones estandarizadas. Por eso reforzar esa necesidad es justo lo contrario de lo que plantea el texto."
+   },
+   {
+    "q": "¿Qué crítica al constructivismo sostiene que las medidas tradicionales de cambio clínico pueden no captar las transformaciones subjetivas o narrativas?",
+    "o": [
+     "Falta de evidencia empírica sólida",
+     "Dificultad en la medición de resultados",
+     "Dificultad para estandarizar las intervenciones"
+    ],
+    "a": 1,
+    "x": "La dificultad en la medición nace de la naturaleza cualitativa y personalizada de estas intervenciones, que las medidas tradicionales no captan bien. La falta de evidencia empírica señala otra carencia: pocos estudios experimentales que respalden su eficacia frente a enfoques como la terapia cognitivo-conductual."
+   },
+   {
+    "q": "¿Cuál de las siguientes NO aparece entre las críticas al modelo constructivista recogidas en el tema?",
+    "o": [
+     "Que puede descuidar factores externos y estructurales del malestar",
+     "Que cuesta evaluar el papel específico de la alianza en el resultado",
+     "Que reduce la terapia a aplicar protocolos rígidos y uniformes"
+    ],
+    "a": 2,
+    "x": "El tema critica justo lo contrario: que, al centrarse en la singularidad de cada persona, cuesta establecer protocolos estandarizados. Descuidar factores externos y estructurales y la dificultad para evaluar el papel de la alianza sí figuran entre las críticas."
+   }
+  ]
+ },
+ {
+  "t": "Axiomas de la comunicación humana",
+  "qs": [
+   {
+    "q": "Según el tema, ¿cuáles son las áreas principales de la comunicación?",
+    "o": [
+     "Fonología, semántica y pragmática",
+     "Morfosintaxis, semántica y pragmática",
+     "Morfosintaxis, semántica y prosodia"
+    ],
+    "a": 1,
+    "x": "El tema identifica tres áreas: morfosintaxis, semántica y pragmática. Las otras opciones cambian una de ellas por un término lingüístico real, como la fonología o la prosodia, que el tema no incluye en esa clasificación."
+   },
+   {
+    "q": "Tras una sesión, un paciente sale más tranquilo y ve su problema de otra forma por cómo le habló su psicóloga. Según el tema, ¿qué aspecto de la comunicación refleja ese efecto?",
+    "o": [
+     "El aspecto pragmático",
+     "El aspecto semántico",
+     "El aspecto morfosintáctico"
+    ],
+    "a": 0,
+    "x": "Cuando el uso o la intención de la comunicación afecta a la conducta, la cognición o la emoción de la persona, el tema habla de aspecto pragmático. La semántica y la morfosintaxis son otras áreas de la comunicación, pero el texto vincula ese efecto sobre la persona solo con la pragmática."
+   },
+   {
+    "q": "¿Cómo concibe el tema las habilidades comunicativas del psicoterapeuta?",
+    "o": [
+     "Como una cualidad personal que el psicoterapeuta puede tener o no",
+     "Como un requisito previo ajeno al tratamiento",
+     "Como herramientas con las que se construye el tratamiento"
+    ],
+    "a": 2,
+    "x": "El tema lo dice de forma expresa: no son una cualidad que el psicoterapeuta pueda tener o no, sino las herramientas con las que construye el tratamiento psicológico. Por eso la idea de cualidad personal es precisamente la que se descarta."
+   },
+   {
+    "q": "Según el tema, ¿qué constituye la base de todos los modelos de psicoterapia vigentes?",
+    "o": [
+     "Saber qué se dice, a quién se dice y por qué",
+     "Saber qué se dice, cómo se dice y cuándo se dice",
+     "Saber cómo se dice, dónde se dice y a quién"
+    ],
+    "a": 1,
+    "x": "La base común que señala el tema es saber qué se dice, cómo se dice y cuándo se dice. Las otras opciones conservan parte de la fórmula, pero introducen elementos como a quién, dónde o por qué, que el texto no menciona."
+   },
+   {
+    "q": "En las intervenciones psicológicas, ¿qué papel atribuye el tema al uso del lenguaje?",
+    "o": [
+     "La herramienta que genera cambios en emociones, conductas y relaciones",
+     "Un canal neutro que transmite información sin llegar a modificar al paciente",
+     "Un complemento de las técnicas, que son las que producen el cambio"
+    ],
+    "a": 0,
+    "x": "Según el tema, el uso del lenguaje es la herramienta que genera cambios en emociones, cogniciones, conductas, fisiología y relaciones afectivo-sociales. No es un canal neutro ni un simple complemento: es el propio instrumento del cambio."
+   },
+   {
+    "q": "En una reunión, un asistente permanece callado todo el tiempo, con los brazos cruzados y mirando hacia otro lado. ¿Qué axioma ilustra el tema con este ejemplo?",
+    "o": [
+     "La relación depende de cómo se puntúan los hechos",
+     "Es imposible no comunicar",
+     "La comunicación puede ser simétrica o complementaria"
+    ],
+    "a": 1,
+    "x": "Es el ejemplo del axioma 1: aunque no diga nada, su postura, su expresión y su silencio comunican desinterés, desacuerdo o incomodidad. La puntuación de los hechos exige una secuencia de interacción entre dos personas, que aquí no se describe."
+   },
+   {
+    "q": "¿Cuál de los siguientes NO es uno de los axiomas de la comunicación recogidos en el tema?",
+    "o": [
+     "Toda comunicación tiende al acuerdo entre emisor y receptor",
+     "Existen dos modalidades de comunicación: digital y analógica",
+     "La comunicación puede ser simétrica o complementaria"
+    ],
+    "a": 0,
+    "x": "Ningún axioma afirma que la comunicación tienda al acuerdo; de hecho, el tema señala que la comunicación simétrica suele generar desacuerdo. Las modalidades digital y analógica y la distinción entre simétrica y complementaria son los axiomas 4 y 5."
+   },
+   {
+    "q": "Al ver llegar a su compañero, una persona le pregunta «¿sabes qué hora es?» con tono de reproche. ¿Qué axioma explica que la pregunta pueda significar «llegas tarde»?",
+    "o": [
+     "Es imposible no comunicar",
+     "La relación depende de cómo se puntúan los hechos",
+     "Existe un nivel de contenido y un nivel de comunicación"
+    ],
+    "a": 2,
+    "x": "Es el ejemplo del axioma 2: en el nivel de contenido se pide la hora, pero en el nivel de comunicación o relacional el tono transmite «llegas tarde». No hay aquí una secuencia de regaños y respuestas que cada uno puntúe de forma distinta."
+   },
+   {
+    "q": "En el ejemplo de «¿sabes qué hora es?», ¿qué corresponde al nivel de contenido del mensaje?",
+    "o": [
+     "El reproche por la tardanza",
+     "La posición de superioridad de quien pregunta",
+     "La petición de información sobre la hora"
+    ],
+    "a": 2,
+    "x": "En el nivel de contenido la persona pregunta por la información referida al tiempo, es decir, por la hora. El reproche de «llegas tarde» pertenece al nivel de comunicación o relacional y se transmite sobre todo con el tono de voz."
+   },
+   {
+    "q": "Según el ejemplo del axioma 2, ¿qué puede transmitir el nivel relacional de «¿sabes qué hora es?» además de un reproche?",
+    "o": [
+     "Un simple deseo de que le digan la hora",
+     "Nada, pues sin reproche solo hay nivel de contenido",
+     "Una relación simétrica entre los interlocutores"
+    ],
+    "a": 0,
+    "x": "El tema plantea dos lecturas relacionales posibles: el reproche de «llegas tarde» o, simplemente, «no sé qué hora es y me gustaría que me lo dijeras». Por tanto, el nivel relacional no desaparece cuando no hay reproche; solo transmite otra cosa."
+   },
+   {
+    "q": "Ella dice: «Le critico porque nunca habla». Él responde: «No hablo porque siempre me critica». ¿Qué axioma describe mejor esta dinámica?",
+    "o": [
+     "La relación depende de cómo se puntúan los hechos",
+     "La comunicación puede ser simétrica o complementaria",
+     "Existe un nivel de contenido y un nivel de comunicación"
+    ],
+    "a": 0,
+    "x": "Es el axioma 3: cada uno puntúa el inicio del conflicto en un punto distinto y ve su conducta como respuesta a la del otro. No es un intercambio de mensajes de igualdad, como en la comunicación simétrica, sino un ciclo de acción y reacción."
+   },
+   {
+    "q": "Según el análisis del tema, ¿qué mantiene la naturaleza tensa, repetitiva y circular de la relación entre Ana y Luis?",
+    "o": [
+     "Un evento aislado que desencadenó el primer conflicto",
+     "Cómo ambos interpretan y puntúan los hechos comunicativos",
+     "La contradicción entre su mensaje digital y su mensaje analógico"
+    ],
+    "a": 1,
+    "x": "El tema concluye que esa relación se mantiene por cómo ambos interpretan y puntúan los hechos comunicativos, más que por un solo evento aislado. Buscar un primer conflicto que lo explique todo es justo la trampa en la que caen los dos."
+   },
+   {
+    "q": "En el ejemplo de Ana y Luis, ¿qué error comparten ambos miembros de la pareja?",
+    "o": [
+     "Usar siempre mensajes de igualdad que les impiden llegar a un acuerdo",
+     "Contradecir con el tono lo que expresan con las palabras",
+     "Ver su conducta como respuesta a la del otro sin ver el ciclo"
+    ],
+    "a": 2,
+    "x": "Ambos ven su propia conducta como una respuesta a la del otro, sin reconocer que están atrapados en un ciclo recíproco de acción y reacción. Los mensajes de igualdad pertenecen al axioma 5 y la contradicción entre tono y palabras, al axioma 4."
+   },
+   {
+    "q": "En la relación que describe el axioma 3, A regaña a B, B se retrae y A vuelve a regañar. ¿Cómo caracteriza el tema esta relación?",
+    "o": [
+     "Recíproca y reiterativa en el tiempo",
+     "Lineal, con una causa inicial identificable",
+     "Complementaria, porque acaba en acuerdo"
+    ],
+    "a": 0,
+    "x": "El tema describe esta relación como recíproca y reiterativa en el tiempo: cada conducta alimenta la del otro. Buscar una causa inicial lineal contradice la idea de que la naturaleza de la relación depende de cómo se puntúan los hechos."
+   },
+   {
+    "q": "Una persona dice «estoy bien» con voz baja, mirada triste y hombros caídos. Según el tema, ¿qué ocurre?",
+    "o": [
+     "Lo digital prevalece y el receptor entenderá que está bien",
+     "Lo analógico contradice lo digital y se entenderá que no está bien",
+     "No hay contradicción, porque ambas modalidades expresan tristeza"
+    ],
+    "a": 1,
+    "x": "Las palabras «estoy bien» son el mensaje digital; el tono, la mirada y la postura, el analógico. Cuando este contradice al digital, el receptor probablemente entienda que no está bien, a pesar de lo que se dijo verbalmente."
+   },
+   {
+    "q": "Según el tema, ¿qué ejemplo muestra que hay mensajes que no podrían entenderse sin la comunicación analógica?",
+    "o": [
+     "Los chistes, que requieren gestos y escenificación",
+     "La discusión de la pareja sobre quién baja la basura",
+     "El ciclo de regaños y silencios de Ana y Luis"
+    ],
+    "a": 0,
+    "x": "El tema pone el ejemplo de los chistes: no podrían entenderse sin la forma en que se cuentan, con gestos y escenificaciones. La discusión sobre la basura ilustra la comunicación simétrica y el caso de Ana y Luis, la puntuación de los hechos."
+   },
+   {
+    "q": "Un psicólogo transcribe y analiza únicamente las palabras exactas de su paciente, sin atender a cómo las dice. Según el axioma 4, ¿en qué modalidad se centra?",
+    "o": [
+     "En la analógica",
+     "En la digital",
+     "En la complementaria"
+    ],
+    "a": 1,
+    "x": "La comunicación digital se corresponde con lo que se dice, es decir, con las palabras literalmente dichas. La analógica sería cómo se dicen: el tono, la expresión facial, la postura o la mirada, que este psicólogo está ignorando."
+   },
+   {
+    "q": "Según el tema, ¿qué caracteriza a la comunicación complementaria?",
+    "o": [
+     "El uso de mensajes de igualdad",
+     "La contradicción entre lo digital y lo analógico",
+     "El uso de mensajes de desigualdad"
+    ],
+    "a": 2,
+    "x": "La comunicación complementaria es aquella en la que las personas utilizan mensajes de desigualdad y, según el tema, suele generar acuerdo. Los mensajes de igualdad definen la comunicación simétrica, que suele generar desacuerdo."
+   },
+   {
+    "q": "Una pareja compara quién ha trabajado más para decidir quién baja la basura y la conversación termina en reproches. ¿Qué tipo de comunicación ilustra y qué suele generar según el tema?",
+    "o": [
+     "Complementaria, y suele generar desacuerdo",
+     "Simétrica, y suele generar desacuerdo",
+     "Simétrica, y suele generar acuerdo"
+    ],
+    "a": 1,
+    "x": "En la comunicación simétrica ambos usan mensajes de igualdad, compitiendo por quién ha trabajado más, y el tema indica que esto suele generar desacuerdo. La complementaria, con mensajes de desigualdad, es la que suele llevar al acuerdo."
+   },
+   {
+    "q": "Según el tema, ¿cuál de estas afirmaciones sobre el axioma 5 es correcta?",
+    "o": [
+     "La comunicación simétrica se basa en mensajes de desigualdad",
+     "La comunicación complementaria suele generar desacuerdo",
+     "Cuando no es simétrica, es más fácil llegar a un acuerdo"
+    ],
+    "a": 2,
+    "x": "El tema afirma que cuando la comunicación no es simétrica, es decir, cuando es asimétrica, resulta más fácil llegar a un acuerdo. Las otras opciones invierten las definiciones: la simétrica usa mensajes de igualdad y la complementaria suele generar acuerdo."
+   }
+  ]
+ },
+ {
+  "t": "Habilidades comunes y transversales a la entrevista",
+  "qs": [
+   {
+    "q": "Al preparar una entrevista, ¿cuál de estas tareas NO figura entre los pasos de preparación que enumera el tema?",
+    "o": [
+     "Comprobar que los sistemas de registro funcionan",
+     "Documentarse sobre particularidades que puedan aparecer",
+     "Acordar con el paciente los objetivos antes de verle"
+    ],
+    "a": 2,
+    "x": "La lista incluye revisar la documentación, estimar puntos y duración, preparar instrumentos, elegir el formato, documentarse sobre particularidades, comprobar el registro y evitar interrupciones. Pactar objetivos con el paciente antes de verle no aparece entre esos pasos."
+   },
+   {
+    "q": "Respecto al contexto de la entrevista, ¿qué indica el tema sobre el espacio personal en la consulta?",
+    "o": [
+     "Que se mantenga una distancia íntima y fija para favorecer la confianza",
+     "Que permita moverse cómodamente, atendiendo a la variabilidad de la distancia",
+     "Que haya siempre una mesa entre ambos para marcar bien los roles de cada uno"
+    ],
+    "a": 1,
+    "x": "El tema pide un espacio personal que permita mover brazos y piernas con comodidad, atendiendo a la cercanía y a la variabilidad de la distancia. Una distancia íntima y fija contradice esa idea, y lo de usar mesa o sofá se plantea como una decisión, no como una norma."
+   },
+   {
+    "q": "Una psicóloga coincide en el supermercado con un paciente al que atiende desde hace meses. Según el tema, ¿cómo debe actuar?",
+    "o": [
+     "No acercarse a saludarle hasta que sea el paciente quien se acerque",
+     "Saludarle con naturalidad para no transmitir frialdad ni rechazo",
+     "Evitar el contacto aunque el paciente se acerque a saludarla"
+    ],
+    "a": 0,
+    "x": "El tema lo dice sin rodeos: fuera de la consulta, el psicólogo no debe ir a saludar al paciente hasta que sea él quien se acerque. Eso no significa esquivarle si se acerca, así que evitar todo contacto va más allá de lo que plantea el texto."
+   },
+   {
+    "q": "Un psicólogo graba en audio todas sus entrevistas para repasarlas después, pero no lo comenta con los pacientes porque las grabaciones son solo para él. Según el tema, ¿qué está haciendo mal?",
+    "o": [
+     "Usar la grabación, que no es un medio de registro admitido",
+     "No advertir al paciente de que registra la información",
+     "No combinar la grabación con notas escritas, como pide el tema"
+    ],
+    "a": 1,
+    "x": "Las grabaciones audiovisuales aparecen entre las formas válidas de registrar la información. El fallo es no advertir al paciente del registro, algo que el tema exige junto con cuidar los aspectos legales y éticos."
+   },
+   {
+    "q": "Quedan cinco minutos de sesión y la paciente saca un tema nuevo, importante pero no urgente. Según la administración del tiempo que propone el tema, ¿qué conviene hacer?",
+    "o": [
+     "Dejarlo pendiente y abordarlo en la próxima sesión",
+     "Alargar la sesión lo necesario para cerrarlo hoy",
+     "Atenderlo a costa del descanso entre entrevistas"
+    ],
+    "a": 0,
+    "x": "El tema pide fijar la duración con antelación, respetar el descanso entre entrevistas y dejar los temas pendientes para la próxima sesión. Alargar la sesión puede parecer más cálido, pero rompe justo ese manejo del tiempo."
+   },
+   {
+    "q": "Según el tema, ¿en qué consiste la «disociación instrumental»?",
+    "o": [
+     "Acercarse empáticamente al paciente, pero quedando lo bastante lejos para que no nos afecte",
+     "Separar la vida personal de la profesional, sin mantener relaciones duales con el paciente",
+     "Desligarse de estereotipos y grupos de referencia al valorar la situación del paciente"
+    ],
+    "a": 0,
+    "x": "Forma parte de la objetividad emocional: es el término justo entre acercarse a nivel empático y quedarse lo bastante lejos para no verse afectado. Evitar relaciones duales pertenece a la ética profesional, y vigilar los estereotipos, a los valores sociales."
+   },
+   {
+    "q": "Un psicólogo acepta que su paciente, que es gestor, le lleve la contabilidad de la consulta a cambio de un descuento en las sesiones. Según el tema, ¿qué actitud básica descuida?",
+    "o": [
+     "La objetividad emocional, al perder la disociación instrumental",
+     "Los valores sociales, al dejarse llevar por su grupo de referencia",
+     "La ética profesional, al mantener una relación dual con el paciente"
+    ],
+    "a": 2,
+    "x": "El tema sitúa expresamente la prohibición de relaciones duales, como las administrativas o personales, dentro de la ética profesional. La objetividad emocional tiene que ver con la distancia afectiva ante el sufrimiento del paciente, no con mantener vínculos adicionales con él."
+   },
+   {
+    "q": "¿Cuál de estos rasgos NO es, según el tema, un elemento común a la entrevista en todos los modelos?",
+    "o": [
+     "Que el terapeuta ejerza siempre algún grado de dirección",
+     "Que tenga como mínimo un formato semiestructurado",
+     "Que la entrevista se enmarque en un modelo teórico"
+    ],
+    "a": 1,
+    "x": "El tema admite entrevistas estructuradas, semiestructuradas o no estructuradas, siempre que sigan unas pautas. Lo que sí comparten todas es cierto grado de dirección del terapeuta, facilitadora o más directiva, una secuencia temporal y el encuadre en un modelo teórico."
+   },
+   {
+    "q": "Paciente: «Desde que me ascendieron salgo de la oficina a las diez y entre semana casi no veo a mis hijos». Entrevistador: «O sea, que el ascenso ha alargado tu jornada y te deja poco tiempo con ellos». ¿Qué técnica emplea el entrevistador?",
+    "o": [
+     "Paráfrasis",
+     "Reflejo",
+     "Resumen o recapitulación"
+    ],
+    "a": 0,
+    "x": "El entrevistador repite con sus propias palabras el contenido cognitivo del mensaje, sin nombrar emociones. No es un reflejo, que se centraría en lo que siente el paciente, ni un resumen, que sintetiza lo cognitivo y lo emocional para ordenar el discurso."
+   },
+   {
+    "q": "Una paciente cuenta, con la voz quebrada, que su hermana no la invitó a su boda. La terapeuta responde: «Te dolió mucho». ¿Qué técnica utiliza?",
+    "o": [
+     "Inmediatez",
+     "Reflejo",
+     "Paráfrasis"
+    ],
+    "a": 1,
+    "x": "Es un comentario empático y breve centrado en el contenido emocional del mensaje, es decir, un reflejo. La inmediatez también puede apoyarse en el reflejo, pero lo aplica a lo que ocurre en el aquí y ahora de la relación terapéutica, no a un episodio que la paciente relata."
+   },
+   {
+    "q": "¿Qué diferencia al resumen o recapitulación de la paráfrasis y del reflejo?",
+    "o": [
+     "Sintetiza lo cognitivo y lo emocional para ordenar el discurso",
+     "Recoge solo lo cognitivo, pero de un tramo largo de la sesión",
+     "Comprueba que se ha entendido bien el mensaje del entrevistado"
+    ],
+    "a": 0,
+    "x": "La paráfrasis se queda en lo cognitivo y el reflejo en lo emocional, mientras que el resumen sintetiza ambos contenidos con la intención de ordenar el discurso del entrevistado. Comprobar que se ha entendido el mensaje es la clarificación, una técnica distinta."
+   },
+   {
+    "q": "Entrevistador: «Cuando dices que tu pareja “pasa de ti”, ¿te refieres a que no te escucha o a que pasáis poco tiempo juntos?». ¿Qué técnica está usando?",
+    "o": [
+     "Indagación y sondeo",
+     "Paráfrasis",
+     "Clarificación"
+    ],
+    "a": 2,
+    "x": "El entrevistador no busca ampliar el relato, sino comprobar que ha entendido bien lo que el paciente quiso decir: eso es clarificación. La indagación usa preguntas abiertas y exploratorias para que el entrevistado construya y amplíe su relato, no para precisar un mensaje ya dado."
+   },
+   {
+    "q": "¿Cuál de estas afirmaciones sobre las autorrevelaciones NO se ajusta a lo que dice el tema?",
+    "o": [
+     "Pueden incluir datos demográficos o experiencias personales del entrevistador",
+     "No deberían contener material íntimo de la vida del entrevistador",
+     "Conviene usarlas de forma sistemática para reforzar el vínculo"
+    ],
+    "a": 2,
+    "x": "El tema advierte que la autorrevelación no debe usarse por sistema: hay que elegir el momento preciso en que facilite la comunicación. Las otras dos afirmaciones sí están en el texto, ya que puede revelar datos demográficos o experiencias, pero sin material íntimo."
+   },
+   {
+    "q": "A mitad de sesión, el terapeuta comenta: «Me da la sensación de que hoy nos está costando más avanzar juntos, quizá porque estamos tocando temas delicados». ¿Qué técnica emplea?",
+    "o": [
+     "Confrontación",
+     "Reflejo",
+     "Inmediatez"
+    ],
+    "a": 2,
+    "x": "Describe lo que está pasando en ese momento en la relación entre ambos, en el aquí y ahora: es inmediatez, una forma de metacomunicación. Un reflejo se centraría en la emoción que expresa el paciente en su mensaje, no en cómo está funcionando la relación."
+   },
+   {
+    "q": "¿Cuál de estas técnicas NO incluye el tema entre las técnicas verbales transversales directivas?",
+    "o": [
+     "Inmediatez",
+     "Información",
+     "Encuadre"
+    ],
+    "a": 0,
+    "x": "La inmediatez cierra la lista de técnicas no directivas, junto a la paráfrasis, el reflejo, el resumen, la clarificación y las autorrevelaciones. La información, aunque suene neutra, figura entre las directivas, igual que el encuadre."
+   },
+   {
+    "q": "La indagación y el sondeo figuran entre las técnicas directivas. Según el tema, ¿qué tipo de preguntas utilizan?",
+    "o": [
+     "Cerradas, para obtener datos concretos y estrechar el foco",
+     "Abiertas, que evitan suposiciones y dejan ampliar el relato",
+     "Preguntas que introducen información nueva para hacer reflexionar"
+    ],
+    "a": 1,
+    "x": "Aunque sea una técnica directiva, la indagación usa preguntas abiertas que evitan suposiciones y permiten al entrevistado construir y ampliar su relato. Introducir información nueva en la pregunta es propio de las presuposiciones, y estrechar el foco, de las preguntas cerradas."
+   },
+   {
+    "q": "Un terapeuta le dice a su paciente que, por lo que cuenta, parece evitar las comidas familiares por miedo a ser criticada. Ella responde con calma que no es así. Según el tema, ¿qué debe hacer el terapeuta?",
+    "o": [
+     "Aceptar la respuesta que da la paciente a su interpretación",
+     "Confrontarla, porque esa negación suele confirmar lo interpretado",
+     "Reformularlo como encuadre hasta que la paciente lo acepte"
+    ],
+    "a": 0,
+    "x": "La interpretación se ofrece asumiendo que puede ser acertada o errónea, y si resulta errónea el entrevistador debe aceptar la respuesta del entrevistado. Tomar la negación como prueba de que acierta contradice justo esa actitud."
+   },
+   {
+    "q": "Una paciente cree que su jefa le encarga los proyectos más difíciles para verla fracasar. La terapeuta le propone verlo como una señal de que confía en su capacidad. ¿Qué técnica utiliza?",
+    "o": [
+     "Interpretación",
+     "Confrontación",
+     "Encuadre"
+    ],
+    "a": 2,
+    "x": "La terapeuta ofrece un modo alternativo y más adaptativo de entender la situación: eso es encuadre. Está relacionado con la interpretación, pero esta identifica lo que estaba implícito en el mensaje del paciente, no propone una manera nueva de ver los hechos."
+   },
+   {
+    "q": "Según el tema, ¿cómo debe emplearse la confrontación?",
+    "o": [
+     "Insistiendo hasta que el entrevistado reconozca su contradicción",
+     "Desde el diálogo, planteando otras ideas sin intentar convencer",
+     "Solo como formulación afirmativa, nunca en forma de pregunta"
+    ],
+    "a": 1,
+    "x": "La confrontación pone de manifiesto contradicciones, pero la mayoría de las veces desde el diálogo y no desde la discusión, sin intentar convencer. Además, el tema la recoge tanto entre las formulaciones como entre las preguntas."
+   },
+   {
+    "q": "¿Cuál de estos objetivos NO persigue la afirmación de capacidad, según el tema?",
+    "o": [
+     "Animar al entrevistado a realizar una determinada actividad",
+     "Ayudarle a tomar conciencia de su propia capacidad",
+     "Explicarle paso a paso cómo realizar la actividad en casa"
+    ],
+    "a": 2,
+    "x": "La afirmación de capacidad sirve para animar, ayudar a tomar conciencia de la propia capacidad y enfatizar los beneficios de implicarse en la actividad. Explicar cómo se hace una técnica, en sesión o en casa, corresponde a las instrucciones."
+   },
+   {
+    "q": "¿Cuál de estos rasgos atribuye el tema a la conversación y NO a la entrevista terapéutica?",
+    "o": [
+     "Los participantes llevan a partes iguales el peso",
+     "Los participantes tienen roles y funciones diferentes",
+     "Uno de los participantes es quien elige el tema"
+    ],
+    "a": 0,
+    "x": "En la conversación, ambos interlocutores llevan a partes iguales el peso. En la entrevista, en cambio, los roles son distintos: uno elige el tema, el entrevistador plantea sobre qué reflexionar y el entrevistado contesta o reflexiona."
+   },
+   {
+    "q": "El tema distingue las técnicas que se usan como formulaciones (enunciados afirmativos) y las que se usan como preguntas. ¿Cuál aparece solo en la lista de preguntas?",
+    "o": [
+     "Inmediatez-metacomunicación",
+     "Indagación o sondeo",
+     "Interpretación-encuadre"
+    ],
+    "a": 1,
+    "x": "La inmediatez y la interpretación-encuadre aparecen en las dos listas, como formulaciones y como preguntas. La indagación o sondeo solo figura entre las preguntas, algo lógico porque consiste precisamente en preguntar para explorar."
+   },
+   {
+    "q": "Según el tema, ¿qué tienen en común el modelo de Heritage y Watson (1979) y el modelo colaborativo de Clark (1996)?",
+    "o": [
+     "Ambos proceden del análisis de la conversación o etnometodología",
+     "Ambos describen tres procesos para manejar las palabras del paciente",
+     "Ambos empezaron estudiando formulaciones que llevan a un acuerdo"
+    ],
+    "a": 2,
+    "x": "El tema los presenta como los dos modelos que comenzaron investigando las formulaciones, las frases afirmativas con las que se llega a un acuerdo en el diálogo. El origen en el análisis de la conversación y los tres procesos son exclusivos de Heritage y Watson."
+   },
+   {
+    "q": "Paciente: «Estoy agotada: cuido de mi madre, trabajo y nadie me ayuda». Terapeuta: «Entiendo que estés agotada: cuidas de tu madre, trabajas y encima nadie te ayuda». Según Heritage y Watson, ¿qué proceso utiliza el terapeuta?",
+    "o": [
+     "Preservación de palabras",
+     "Eliminación de la información",
+     "Transformación de las palabras"
+    ],
+    "a": 0,
+    "x": "El terapeuta conserva las palabras del paciente para devolverle un resumen con tono empático: es la preservación. No descarta ninguna parte del mensaje, como haría la eliminación, ni cambia el significado de ninguna palabra, como haría la transformación."
+   },
+   {
+    "q": "Un paciente habla de su insomnio, de las discusiones con su hermano y de lo caro que está el alquiler. El terapeuta responde: «Centrémonos en las noches en que no consigues dormir; cuéntame cómo son». Según Heritage y Watson, ¿qué proceso aplica?",
+    "o": [
+     "Transformación de las palabras",
+     "Eliminación de la información",
+     "Preservación de palabras"
+    ],
+    "a": 1,
+    "x": "El terapeuta descarta voluntariamente parte del mensaje para centrarse en la información que le interesa: es la eliminación. No hay preservación, porque no devuelve el contenido completo, ni transformación, porque no cambia el significado de ninguna palabra."
+   },
+   {
+    "q": "Un paciente afirma: «No hago nada para salir de esta situación», aunque ha contado que envía currículos cada día y que se ha apuntado a un curso. El terapeuta le señala que, en realidad, parece que hace muchas cosas para cambiar su situación. Según Heritage y Watson, ¿qué proceso utiliza?",
+    "o": [
+     "Preservación de palabras",
+     "Eliminación de la información",
+     "Transformación de las palabras"
+    ],
+    "a": 2,
+    "x": "El terapeuta cambia el uso de la expresión «no hacer nada» y genera un significado distinto y más adaptativo: eso es la transformación de las palabras. La eliminación descartaría parte del mensaje, y aquí no se descarta nada, se resignifica lo que el paciente ha dicho."
+   },
+   {
+    "q": "En el modelo colaborativo de Clark (1996), ¿a qué se denomina grounding?",
+    "o": [
+     "A ir creando conocimiento compartido y asegurar que ambos entienden lo dicho",
+     "Al conocimiento previo compartido, como la cultura o el léxico del idioma",
+     "A que el sentido de una frase dependa de la frase que la antecede"
+    ],
+    "a": 0,
+    "x": "El grounding es la construcción progresiva de conocimiento compartido, asegurándose de que ambas partes entienden lo dicho. La cultura y el léxico son el conocimiento previo compartido, y la dependencia entre frases ilustra la acción conjunta o joint action."
+   },
+   {
+    "q": "Un paciente con ansiedad lleva meses sin salir solo de casa. La terapeuta le pregunta: «¿Qué será lo primero que hagas cuando esa ansiedad ya no te frene?». ¿Qué recurso del lenguaje emplea?",
+    "o": [
+     "Una pregunta cerrada",
+     "Una presuposición",
+     "Una indagación o sondeo"
+    ],
+    "a": 1,
+    "x": "La pregunta da por hecho que la ansiedad dejará de frenarle, algo que el paciente no ha dicho: es una presuposición, que busca cambiar su forma de ver las cosas. La indagación, en cambio, usa preguntas abiertas que evitan suposiciones."
+   },
+   {
+    "q": "¿Cuál de estos usos atribuye el tema a las preguntas cerradas?",
+    "o": [
+     "Observar el lenguaje del entrevistado para ajustarnos a él",
+     "Generar una falsa ilusión de libertad con las opciones de respuesta",
+     "Dejar hablar al entrevistado sin sesgarle con la dirección de la pregunta"
+    ],
+    "a": 1,
+    "x": "Las cerradas sirven para estrechar un área, dirigir la conversación hacia un foco o incluso generar una falsa ilusión de libertad con las opciones de respuesta. Observar el lenguaje del paciente y dejarle hablar sin sesgarle son, en cambio, ventajas de las abiertas."
+   },
+   {
+    "q": "El terapeuta pregunta: «¿Prefieres que hoy hablemos de tu trabajo o de tu relación con tu madre?», dos temas que el paciente ya ha sacado en sesiones anteriores. ¿Cómo la clasificaría el tema?",
+    "o": [
+     "Abierta, porque deja al paciente elegir de qué hablar",
+     "Presuposicional, porque introduce información nueva",
+     "Cerrada, porque ofrece opciones de respuesta fijadas"
+    ],
+    "a": 2,
+    "x": "Aunque parezca dar libertad, ofrece opciones de respuesta predeterminadas, así que es cerrada. Una abierta dejaría al paciente hablar de lo que le preocupa sin sesgarle con la dirección de la pregunta, y aquí tampoco hay información nueva que la haga presuposicional."
+   }
+  ]
+ },
+ {
+  "t": "Perspectivas teóricas sobre la entrevista en psicoterapia",
+  "qs": [
+   {
+    "q": "¿Qué afirmación sobre la personalidad corresponde a la terapia de conducta?",
+    "o": [
+     "Es la forma de responder a estímulos, determinada por la biología o la historia de aprendizaje",
+     "Es el conjunto de esquemas cognitivos que almacenan la información procesada desde la infancia",
+     "Se resume en un esquema que enlaza acontecimientos activadores, creencias y consecuencias"
+    ],
+    "a": 0,
+    "x": "La terapia de conducta reduce la personalidad a la forma de responder a estímulos, moldeada por la biología o el aprendizaje. El esquema A-B-C también describe la personalidad, pero es la propuesta de Ellis, no la de la terapia de conducta."
+   },
+   {
+    "q": "Un paciente se aparta de golpe al ver un perro grande. Ya más calmado, repasa la escena y concluye que el animal estaba atado y no suponía peligro. Según Beck, ¿qué intervino en ese segundo momento?",
+    "o": [
+     "El sistema primario, que se activa automáticamente ante la información ambiental",
+     "El sistema secundario o reflexivo, más lento pero que permite hacer evaluaciones",
+     "Un esquema de autoprotección, que sirve para detectar amenazas en el entorno"
+    ],
+    "a": 1,
+    "x": "Volver sobre lo ocurrido con calma y valorarlo es propio del sistema secundario o reflexivo, más lento pero evaluador. El sistema primario explicaría la retirada inmediata ante el perro, no la revisión posterior de la escena."
+   },
+   {
+    "q": "Una estudiante se repite: «si repaso un poco cada día, aprobaré todo». Según la terapia cognitiva de Beck, ¿qué tipo de esquema refleja y para qué sirve?",
+    "o": [
+     "Autoprotección, que sirve para detectar amenazas",
+     "Autoexpansivo, que sirve para detectar amenazas",
+     "Autoexpansivo, que sirve para mejorar recursos"
+    ],
+    "a": 2,
+    "x": "La creencia encaja con el ejemplo del tema «si hago mucho ejercicio adelgazaré»: es un esquema autoexpansivo, orientado a mejorar recursos. Detectar amenazas es la función de los esquemas de autoprotección, no de los autoexpansivos."
+   },
+   {
+    "q": "Una paciente siente de repente una oleada de tristeza sin motivo aparente, piensa «me estoy volviendo loca» y se encierra en su cuarto. En el esquema A-B-C de Ellis, ¿qué papel tiene esa tristeza inicial?",
+    "o": [
+     "Es una consecuencia emocional de la creencia activada",
+     "Es un acontecimiento activador de tipo interno",
+     "Es una creencia que interpreta lo que está ocurriendo"
+    ],
+    "a": 1,
+    "x": "Para Ellis, los acontecimientos activadores incluyen experiencias internas como las emociones o los pensamientos, no solo hechos externos. Esa tristeza aparece antes de la creencia «me estoy volviendo loca» y la dispara, así que no puede ser su consecuencia; encerrarse sí lo es."
+   },
+   {
+    "q": "Dentro del modelo cognitivo-conductual, ¿qué afirma el tema sobre el establecimiento de la relación terapéutica?",
+    "o": [
+     "Es un paso esencial en Beck y Ellis, pero no es necesario en terapia de conducta",
+     "Es un paso esencial en terapia de conducta, pero no es necesario en Beck y Ellis",
+     "Es esencial en las tres terapias, porque la entrevista está muy estructurada"
+    ],
+    "a": 0,
+    "x": "El tema explica que depende de la terapia: Beck y Ellis la incluyen como paso esencial de su proceso. En terapia de conducta, en cambio, no se considera necesaria porque el papel del terapeuta es sumamente directivo."
+   },
+   {
+    "q": "¿Qué secuencia de procesos recoge el tema para la entrevista cognitivo-conductual?",
+    "o": [
+     "Definir la conducta problema, evaluar, establecer la línea base, explicar lo que ocurre y planificar la intervención",
+     "Definir la conducta problema, establecer la línea base, evaluar, explicar lo que ocurre y planificar la intervención",
+     "Definir la conducta problema, establecer la línea base, evaluar, planificar la intervención y explicar lo que ocurre"
+    ],
+    "a": 1,
+    "x": "Tras definir la conducta problema se fija la línea base de la conducta-cognición y después se evalúa, por ejemplo con cuestionarios. La explicación de lo que le ocurre a la persona va antes del plan de intervención, que se ajusta a los objetivos marcados."
+   },
+   {
+    "q": "En el modelo sistémico, la retroalimentación es el proceso por el que las acciones de los miembros generan respuestas que vuelven a influir en ellos o en el sistema. ¿Qué distingue a la negativa de la positiva?",
+    "o": [
+     "La negativa busca mantener la homeostasis; la positiva introduce cambio",
+     "La negativa introduce cambio; la positiva busca mantener la homeostasis",
+     "La negativa deteriora la relación; la positiva refuerza los vínculos"
+    ],
+    "a": 0,
+    "x": "Según el tema, la retroalimentación negativa busca mantener el equilibrio u homeostasis y la positiva introduce cambio o transformación. Los términos no valoran si la respuesta es buena o mala para la relación, sino si conserva o transforma el sistema."
+   },
+   {
+    "q": "En terapia de pareja, ella critica porque él se distancia y él se distancia porque ella critica. El terapeuta renuncia a averiguar quién empezó y estudia cómo cada conducta alimenta a la otra. ¿Qué concepto sistémico aplica?",
+    "o": [
+     "Totalidad",
+     "Retroalimentación positiva",
+     "Causalidad circular"
+    ],
+    "a": 2,
+    "x": "La causalidad circular entiende cada conducta como respuesta y estímulo a la vez, así que nadie es «el origen» del problema. La retroalimentación positiva introduce cambio en el sistema, y aquí el ciclo se repite sin transformarse."
+   },
+   {
+    "q": "Sesión tras sesión, el terapeuta observa que cuando el padre alza la voz la hija se calla, el padre se frustra y grita más, y la madre media; todo se repite siempre igual. Al describir esta «danza relacional», ¿qué concepto está usando?",
+    "o": [
+     "Pauta transaccional",
+     "Patrón interaccional",
+     "Coalición"
+    ],
+    "a": 1,
+    "x": "El patrón interaccional es la secuencia repetitiva de comunicación y conducta entre los miembros, y permite describir la danza relacional en lugar de actos aislados. La pauta transaccional alude a las reglas que guían la relación, no a la secuencia observada."
+   },
+   {
+    "q": "Un adolescente llega con ansiedad y desmotivación. La terapeuta decide intervenir con toda la familia, porque entiende que lo que le ocurre a un miembro afecta al conjunto y que el síntoma podría estar manteniendo unidos a los padres. ¿Qué concepto sistémico guía su decisión?",
+    "o": [
+     "Causalidad circular",
+     "Patrón interaccional",
+     "Totalidad"
+    ],
+    "a": 2,
+    "x": "La totalidad sostiene que el sistema es más que la suma de sus partes y que lo que le pasa a un miembro afecta al conjunto. Por eso no se trata solo al «portador del síntoma». La causalidad circular explica ciclos de acción y respuesta, no esta ampliación del foco."
+   },
+   {
+    "q": "¿Qué teorías señala el tema como base de las terapias sistémicas?",
+    "o": [
+     "La teoría general de los sistemas de Bertalanffy y la teoría de la comunicación de Watzlawick",
+     "La teoría general de los sistemas de Watzlawick y la teoría de la comunicación de Bertalanffy",
+     "La teoría de la comunicación de Watzlawick y la teoría estratégica del poder de Haley"
+    ],
+    "a": 0,
+    "x": "El tema sitúa como bases la teoría general de los sistemas de Bertalanffy y la teoría de la comunicación de Watzlawick, Jackson y Bavelas. Cruzar los autores es el error típico, y Haley es un autor de la terapia estratégica, no una de sus bases teóricas."
+   },
+   {
+    "q": "Dentro de la terapia estratégica comunicacional, ¿qué idea atribuye el tema específicamente a Jay Haley y no al MRI?",
+    "o": [
+     "Las soluciones intentadas ineficaces mantienen el problema",
+     "Los problemas aparecen por una distribución inadecuada del poder",
+     "Las personas automatizan secuencias interaccionales desadaptadas"
+    ],
+    "a": 1,
+    "x": "Haley entiende que los problemas surgen cuando el poder se distribuye mal en el sistema y que los síntomas comunican algo de forma disfuncional. Las soluciones intentadas ineficaces y las secuencias desadaptadas automatizadas son ideas que el tema recoge en el apartado del MRI."
+   },
+   {
+    "q": "Una vez establecido cuál es el problema, ¿en qué orden se trabaja con las soluciones intentadas ineficaces?",
+    "o": [
+     "Listar las soluciones intentadas, pensar un giro de 180 grados, hallar su denominador común, diseñar una tarea y pensar cómo venderla",
+     "Listar las soluciones intentadas, hallar su denominador común, diseñar una tarea, pensar cómo venderla y pensar un giro de 180 grados",
+     "Listar las soluciones intentadas, hallar su denominador común, pensar un giro de 180 grados, diseñar una tarea y pensar cómo venderla"
+    ],
+    "a": 2,
+    "x": "Primero se listan los intentos fallidos y se busca lo que tienen en común; solo entonces tiene sentido pensar un giro de 180 grados respecto a ese denominador. Después se diseña la tarea y, por último, se piensa cómo venderla."
+   },
+   {
+    "q": "Una paciente con insomnio se acuesta cada noche decidida a obligarse a dormir, y cuanto más lo intenta, más se desvela. ¿Qué denominador común del MRI subyace a sus soluciones intentadas?",
+    "o": [
+     "El intento de forzar algo que solo puede ocurrir de manera espontánea",
+     "El intento de dominar un acontecimiento temido aplazándolo",
+     "El intento de conseguir sumisión a través de la libre aceptación"
+    ],
+    "a": 0,
+    "x": "Dormirse es algo espontáneo: forzarlo voluntariamente lo impide, y ese es el denominador común de sus intentos. Dominar un acontecimiento temido aplazándolo sería, por ejemplo, retrasar una y otra vez una exposición oral, que no es lo que hace esta paciente."
+   },
+   {
+    "q": "En una familia, las peleas por los deberes siempre las protagonizan la madre y el hijo. El terapeuta pide que, durante dos semanas, sea el padre quien se encargue de ese momento. ¿Qué cambio en la secuencia problema está introduciendo?",
+    "o": [
+     "Cambiar el orden de algunos elementos del problema",
+     "Cambiar las personas que intervienen",
+     "Cambiar el momento del día en el que se produce"
+    ],
+    "a": 1,
+    "x": "Sustituir a la madre por el padre en la secuencia es cambiar las personas que intervienen, uno de los cambios propuestos en la terapia estratégica. No se altera el orden de los elementos ni la hora: la escena es la misma, pero con otro protagonista."
+   },
+   {
+    "q": "En terapia estructural, la terapeuta detecta que madre e hijo se unen sistemáticamente para descalificar las decisiones del padre. ¿Cómo se denomina esta unión?",
+    "o": [
+     "Coalición, porque se dirige contra un tercero",
+     "Alianza, porque une a dos miembros del sistema",
+     "Subsistema, porque agrupa a dos miembros"
+    ],
+    "a": 0,
+    "x": "El tema distingue la alianza, unión de dos o más personas con finalidad positiva, de la coalición, en la que se unen en contra de un tercero. Aquí la unión sirve para descalificar al padre, así que es una coalición."
+   },
+   {
+    "q": "En una familia todos se enteran de todo y se sienten muy arropados, pero a los hijos les cuesta tomar decisiones por su cuenta. Según la terapia estructural, ¿qué tipo de límites describe?",
+    "o": [
+     "Límites claros",
+     "Límites rígidos",
+     "Límites difusos"
+    ],
+    "a": 2,
+    "x": "Los límites difusos permiten mucho intercambio de información y apoyo emocional, pero dificultan la independencia. Los rígidos harían lo contrario: poca comunicación y poco apoyo, aunque facilitan la autonomía."
+   },
+   {
+    "q": "¿Cuál de estas ideas NO forma parte de la visión positiva de la persona en la terapia centrada en soluciones?",
+    "o": [
+     "Las personas tienen alguna competencia, personal o social",
+     "Un diagnóstico preciso ayuda a valorar los recursos de cada persona",
+     "Las personas, no el psicólogo, protagonizan su propio cambio"
+    ],
+    "a": 1,
+    "x": "La terapia centrada en soluciones sostiene que las personas son únicas y que etiquetarlas con diagnósticos traiciona su valor. Que la persona, y no el psicólogo, protagonice su cambio sí es una de sus premisas."
+   },
+   {
+    "q": "En la primera sesión, la terapeuta pregunta: «Desde que llamó para pedir cita hasta hoy, ¿ha notado algún cambio?». Según la terapia centrada en soluciones, ¿qué está haciendo?",
+    "o": [
+     "Buscar avances con la pregunta de cambio pretratamiento",
+     "Fijar la línea base de la conducta que se va a modificar",
+     "Explorar soluciones intentadas para hallar su denominador común"
+    ],
+    "a": 0,
+    "x": "Muchas personas notan cambios entre la llamada y la primera cita, y la terapia centrada en soluciones se agarra a cualquiera de ellos. La línea base es un paso cognitivo-conductual que mide la conducta antes de intervenir, no una búsqueda de avances."
+   },
+   {
+    "q": "¿Cómo explica la terapia narrativa el origen de los problemas?",
+    "o": [
+     "Surgen de relatos sin salida, saturados de problemas, que omiten detalles importantes",
+     "Surgen de soluciones intentadas ineficaces que mantienen secuencias desadaptadas",
+     "Surgen de la discrepancia entre el yo organismo y un autoconcepto distorsionado"
+    ],
+    "a": 0,
+    "x": "Para la terapia narrativa, los problemas aparecen cuando la persona construye relatos saturados de problemas, versiones empobrecidas de su realidad. Las soluciones intentadas ineficaces son la explicación del MRI, y la discrepancia con el autoconcepto, la de Rogers."
+   },
+   {
+    "q": "Tras acordar con una paciente llamar «el ogro» a su miedo, el terapeuta le pregunta: «¿Qué te está quitando en tu vida ese ogro?». ¿En qué paso de la externalización se encuentra?",
+    "o": [
+     "Analizar los éxitos de la persona frente al problema",
+     "Analizar el efecto que el problema tiene sobre la persona",
+     "Decidir qué aspecto del problema se va a externalizar"
+    ],
+    "a": 1,
+    "x": "Una vez negociado el nombre del problema, se analiza el efecto que tiene sobre la persona, que es justo lo que explora la pregunta sobre el ogro. Los éxitos se trabajan después, con preguntas como cuándo ha sido capaz de vencerlo y cómo."
+   },
+   {
+    "q": "Según los procesos comunes del modelo sistémico, ¿en qué terapias suele adoptar el terapeuta un papel directivo?",
+    "o": [
+     "En la centrada en soluciones y en la narrativa",
+     "En la estructural y en la narrativa",
+     "En la estratégica y en la estructural"
+    ],
+    "a": 2,
+    "x": "El tema señala que en la terapia estratégica y en la estructural el terapeuta suele ser directivo. En la centrada en soluciones y en la narrativa adopta un papel más facilitador; de hecho, la narrativa se define como no directiva."
+   },
+   {
+    "q": "¿Cuál de estas características NO corresponde a la entrevista común a las terapias del modelo sistémico?",
+    "o": [
+     "La demanda y los objetivos se negocian con la persona",
+     "Se emplea un lenguaje socrático desde la primera sesión",
+     "Se hace un diagnóstico diferencial antes de intervenir"
+    ],
+    "a": 2,
+    "x": "En el modelo sistémico la entrevista es no normativa: no busca un diagnóstico diferencial y se evalúa e interviene a la vez desde la primera sesión. Negociar la demanda y usar un lenguaje socrático sí son procesos comunes del modelo."
+   },
+   {
+    "q": "En la terapia Gestalt, la idea de que las necesidades aparecen y desaparecen, de modo que lo que hoy importa mañana no importará, se describe como...",
+    "o": [
+     "Un ciclo de contacto-retirada",
+     "Una dinámica de figura-fondo",
+     "Una integración de opuestos"
+    ],
+    "a": 1,
+    "x": "El tema explica que las necesidades aparecen y desaparecen en una dinámica de figura-fondo. El ciclo de contacto-retirada describe otra cosa: cómo interactuamos con el entorno, satisfaciendo necesidades con el contacto y asimilando lo obtenido con la retirada."
+   },
+   {
+    "q": "Según la terapia Gestalt, ¿cuál de estos procesos NO está entre los que permiten el crecimiento?",
+    "o": [
+     "Elegir el polo más adaptativo de cada polaridad",
+     "Asumir la responsabilidad sobre lo que hacemos y sentimos",
+     "Tomar conciencia de lo que nos ocurre, el darse cuenta"
+    ],
+    "a": 0,
+    "x": "Para la Gestalt, el autoconcepto se forma eligiendo entre polos, pero lo sano es integrar las polaridades aceptando que podemos estar en ambos. Darse cuenta y asumir responsabilidad sí figuran entre lo que permite crecer."
+   },
+   {
+    "q": "¿Qué papel atribuye el tema a la relación terapéutica en la terapia Gestalt?",
+    "o": [
+     "Es la propia técnica que reactiva la tendencia actualizadora",
+     "Permite confrontar a la persona con lo que le causa malestar",
+     "No es necesaria, porque el terapeuta es sumamente directivo"
+    ],
+    "a": 1,
+    "x": "En Gestalt la relación es importante para poder confrontar con la persona lo que le causa malestar, y el terapeuta adopta un rol simpático y facilitador. Que la relación sea la técnica en sí y reactive la tendencia actualizadora es la postura de Rogers."
+   },
+   {
+    "q": "La terapeuta coloca una silla frente al paciente y le pide que hable a su padre fallecido como si estuviera allí; después le invita a sentarse en esa silla y responder como él. ¿Qué técnica utiliza?",
+    "o": [
+     "El club de vida, de la terapia narrativa",
+     "El uso de testigos externos, de la terapia narrativa",
+     "La silla vacía, de la terapia Gestalt"
+    ],
+    "a": 2,
+    "x": "Dialogar con alguien ausente y luego cambiar de silla para adoptar su papel es la silla vacía, muy usada en Gestalt con asuntos pendientes. El club de vida también reúne simbólicamente a personas significativas, pero como fuentes de apoyo, no mediante un diálogo con cambio de rol."
+   },
+   {
+    "q": "Una joven que se percibe creativa recibe críticas constantes de su familia por «no servir para nada artístico» y acaba dejando de confiar en sus capacidades. Según Rogers, ¿qué explica su malestar?",
+    "o": [
+     "La discrepancia entre su yo organismo y un autoconcepto distorsionado",
+     "Una creencia irracional activada por un acontecimiento externo",
+     "Un relato saturado de problemas que omite detalles de su vida"
+    ],
+    "a": 0,
+    "x": "Rogers explica que, si las críticas no encajan con cómo se percibe la persona, surge la incongruencia entre el yo organismo y un autoconcepto distorsionado. Por eso deja de confiar en sus capacidades. El relato saturado de problemas es la explicación de la terapia narrativa."
+   },
+   {
+    "q": "Para que la relación terapéutica reactive la tendencia actualizadora, Rogers plantea varias condiciones. ¿Cuál NO es una de ellas?",
+    "o": [
+     "Que dos personas estén en contacto psicológico",
+     "Que el terapeuta acepte incondicionalmente al cliente",
+     "Que el cliente se encuentre en estado de congruencia"
+    ],
+    "a": 2,
+    "x": "Rogers pide un cliente en estado de no congruencia y un terapeuta congruente, auténtico, con aceptación incondicional y comprensión empática. Atribuir la congruencia al cliente invierte los papeles: precisamente su incongruencia es lo que motiva la terapia."
+   },
+   {
+    "q": "¿En qué terapia del tema NO se establecen objetivos, al entender que la persona encontrará a lo largo del proceso la dirección de su vida?",
+    "o": [
+     "Terapia Gestalt",
+     "Terapia centrada en la persona",
+     "Terapia centrada en soluciones"
+    ],
+    "a": 1,
+    "x": "En la terapia de Rogers no se fijan objetivos: se confía en que la persona encuentre su propia dirección. En Gestalt, en cambio, los objetivos se discuten con la persona, y en la centrada en soluciones se negocian mediante la proyección al futuro."
+   }
+  ]
+ },
+ {
+  "t": "La devolución de la entrevista",
+  "qs": [
+   {
+    "q": "Según el tema, ¿en qué se fundamenta la devolución al cliente?",
+    "o": [
+     "En la obligación del cliente de aceptar la formulación del terapeuta",
+     "En el derecho del cliente a ser informado del resultado de su evaluación",
+     "En la necesidad de remitir un informe técnico escrito al profesional derivante"
+    ],
+    "a": 1,
+    "x": "El tema establece que el cliente tiene derecho a ser informado del resultado de su evaluación, y de ahí parte la devolución. Lejos de exigirle que acepte sin más la formulación, el texto insiste en negociar las diferencias y lograr una visión compartida."
+   },
+   {
+    "q": "¿Cuál de los siguientes NO es uno de los objetivos de la devolución recogidos en el tema?",
+    "o": [
+     "Lograr una visión compartida del problema",
+     "Obtener el consentimiento informado del cliente",
+     "Negociar las diferencias con el cliente"
+    ],
+    "a": 1,
+    "x": "Los objetivos de la devolución son proporcionar información clara y ajustada, lograr una visión compartida del problema y negociar las diferencias. Obtener el consentimiento informado es un principio del modelo de toma de decisiones compartida de Charles et al. (1999), no uno de esos objetivos."
+   },
+   {
+    "q": "Proporcionar instrucciones de gestión y manejo, el llamado «rol psicoeducativo», forma parte según el tema del objetivo de...",
+    "o": [
+     "Proporcionar información clara y ajustada al cliente",
+     "Negociar las diferencias",
+     "Lograr una visión compartida del problema"
+    ],
+    "a": 2,
+    "x": "El tema incluye el rol psicoeducativo en lograr una visión compartida, junto a incorporar la perspectiva del cliente y promover su implicación activa. Aunque suene a dar información, el primer objetivo se centra en transmitir la visión profesional del problema y la formulación del caso."
+   },
+   {
+    "q": "Al final de la devolución, una psicóloga debate las dudas del cliente, buscan consenso sobre el problema y acuerdan juntos un plan de tratamiento. ¿Qué objetivo está trabajando?",
+    "o": [
+     "Negociar las diferencias",
+     "Lograr una visión compartida del problema",
+     "Proporcionar información clara y ajustada"
+    ],
+    "a": 0,
+    "x": "Debatir dudas, lograr consenso sobre el problema y consensuar un plan de tratamiento son tareas que el tema sitúa en negociar las diferencias. Lograr una visión compartida se centra en incorporar la perspectiva del cliente y explorar sus pensamientos, sentimientos y creencias."
+   },
+   {
+    "q": "¿Cómo describe el tema la explicación del problema en el modelo de toma compartida de decisiones?",
+    "o": [
+     "Sencilla y comprensible, aunque sin criterios formales",
+     "Sencilla, detallada y basada en evidencias",
+     "Técnica y precisa, aceptada sin negociación"
+    ],
+    "a": 1,
+    "x": "El modelo plantea una explicación sencilla y detallada, comprensible para el cliente, justificada y basada en evidencias y criterios formales. Que sea comprensible no exige renunciar a los criterios formales, y además el tema pide presentar la negociación."
+   },
+   {
+    "q": "Según los principios de Charles et al. (1999), ¿qué principio sigue inmediatamente a asegurarse de que el cliente entiende las alternativas de tratamiento?",
+    "o": [
+     "Obtener el consentimiento informado del cliente",
+     "Lograr un consenso entre clínico y cliente",
+     "Mejorar los mecanismos de afrontamiento"
+    ],
+    "a": 1,
+    "x": "Tras comprender el problema, el diagnóstico adicional y las alternativas, el cuarto principio es conseguir un consenso adecuado entre clínico y cliente sobre esos tres objetivos. El consentimiento informado llega después, en el quinto, una vez alcanzado ese consenso."
+   },
+   {
+    "q": "Según Charles et al. (1999), mejorar los mecanismos de afrontamiento del cliente incluye su capacidad para...",
+    "o": [
+     "Tolerar la ambigüedad o incertidumbre de su problema",
+     "Eliminar la incertidumbre asociada a su problema y tratamiento",
+     "Aceptar el diagnóstico sin dudas ni ambigüedades"
+    ],
+    "a": 0,
+    "x": "El sexto principio habla de tolerar la ambigüedad o incertidumbre asociada a los problemas y a su tratamiento, no de eliminarla. El matiz importa: se asume que la incertidumbre forma parte del proceso y se refuerza la capacidad de convivir con ella."
+   },
+   {
+    "q": "¿Cuál de los siguientes NO es un principio del modelo de toma de decisiones compartida de Charles et al. (1999)?",
+    "o": [
+     "Facilitar la motivación del cliente para el cambio",
+     "Asegurar cambios en su estilo de vida si son necesarios",
+     "Evitar procedimientos de diagnóstico adicional"
+    ],
+    "a": 2,
+    "x": "El segundo principio no pide evitar el diagnóstico adicional, sino asegurarse de que el cliente comprende su utilidad, necesidad o alcance cuando sea necesario. Facilitar la motivación para el cambio y asegurar cambios en el estilo de vida sí son principios del modelo."
+   },
+   {
+    "q": "Un psicólogo dice a su cliente que tiene «una fobia» y el cliente entiende que «está loco». ¿Qué advertencia del tema se ha pasado por alto?",
+    "o": [
+     "Organizar la información en bloques secuenciados",
+     "Comprobar que la etiqueta significa lo mismo para ambos",
+     "Aportar información adicional mediante psicoeducación"
+    ],
+    "a": 1,
+    "x": "El tema pide cuidado con las etiquetas diagnósticas y preguntarse si significan lo mismo para cliente y terapeuta, porque la jerga profesional choca con la cultura popular. La psicoeducación aporta información adicional, pero el fallo aquí es no haber comprobado qué entendía el cliente por fobia."
+   },
+   {
+    "q": "Según el tema, ¿en qué enfoques tiene base terapéutica el uso de analogías, metáforas y refranes al transformar la información?",
+    "o": [
+     "En la narrativa o ACT",
+     "En el psicoanálisis o la terapia familiar",
+     "En el cognitivismo o la terapia sistémica"
+    ],
+    "a": 0,
+    "x": "Al explicar cómo transformar la información, el tema vincula las analogías, metáforas y refranes con una base terapéutica en narrativa o ACT. Las otras combinaciones citan modelos reales, pero el texto no los relaciona con este recurso."
+   },
+   {
+    "q": "Durante la devolución, la psicóloga dice: «Ahora quiero que prestes atención a esta explicación» y, al final, repite y resume los puntos clave. ¿Qué técnica aplica?",
+    "o": [
+     "Organizar la información en bloques",
+     "Reformular las narraciones del cliente",
+     "Focalizar la atención"
+    ],
+    "a": 2,
+    "x": "Subrayar la información y usar repeticiones y resúmenes para reforzar lo relevante son técnicas de focalización de la atención. Organizar en bloques consiste en separar la información en conjuntos secuenciados, con pausas entre ellos, algo que el caso no describe."
+   },
+   {
+    "q": "Un cliente cuenta que sus olvidos demuestran que «es un inútil». La terapeuta no niega los olvidos, pero los reinterpreta como efecto del agotamiento y les da un nuevo significado. ¿Qué técnica utiliza?",
+    "o": [
+     "Reformular las narraciones del cliente",
+     "Focalizar la atención en los aspectos centrales",
+     "Organizar la información en bloques"
+    ],
+    "a": 0,
+    "x": "Reformular las narraciones del cliente implica no negar los síntomas, sino reinterpretarlos o dar explicaciones alternativas con un nuevo significado compartido. Focalizar la atención consistiría en resaltar, repetir o resumir lo central, no en cambiar el sentido de lo que cuenta."
+   },
+   {
+    "q": "¿Qué ventaja atribuye el tema a organizar la información en conjuntos coherentes, separados y secuenciados?",
+    "o": [
+     "Permite transmitir toda la información sin pausas",
+     "Permite observar reacciones y aclarar dudas de cada bloque",
+     "Permite prescindir de los resúmenes y las repeticiones"
+    ],
+    "a": 1,
+    "x": "Según el tema, organizar la información en bloques permite observar las reacciones del cliente y aclarar las dudas de cada bloque, con pausas entre uno y otro. Transmitirlo todo sin pausas es justo lo que esta técnica intenta evitar."
+   },
+   {
+    "q": "Según el tema, ¿cómo se entiende el final de la intervención en la fase de terminación del proceso terapéutico?",
+    "o": [
+     "Como el momento en que se agotan las sesiones pactadas",
+     "Como el momento en que el paciente deja de acudir",
+     "Como el momento en que se alcanzan con éxito los objetivos"
+    ],
+    "a": 2,
+    "x": "La terminación es el final de la intervención entendido como el momento en que se han alcanzado con éxito los objetivos de trabajo negociados. Que el paciente deje de acudir sin avisar es abandono, que el tema considera una terminación inapropiada."
+   },
+   {
+    "q": "Una psicóloga interrumpe la terapia antes de negociar su final, cuando la paciente aún no está preparada para terminar. Según el tema, ¿qué debería intentar?",
+    "o": [
+     "Intentar derivarla a otro profesional",
+     "Intentar contactarla para retomar la terapia",
+     "Darle el alta por objetivos cumplidos"
+    ],
+    "a": 0,
+    "x": "Cuando es el psicólogo quien abandona antes de negociar la finalización y la persona no está preparada, el tema indica que se debe intentar derivarla. Contactar es la respuesta prevista cuando es el cliente quien abandona la terapia sin avisar."
+   },
+   {
+    "q": "Según el tema, ¿con qué se relaciona la demora en dar la primera cita a alguien que presenta un problema severo?",
+    "o": [
+     "Con abandonar tras las primeras sesiones",
+     "Con una mayor dependencia del terapeuta",
+     "Con no asistir a la cita inicial"
+    ],
+    "a": 2,
+    "x": "El primer factor señala que retrasar la primera cita a alguien con un problema severo se relaciona con no asistir a la cita inicial. El abandono posterior se vincula con otros factores, como percibir al terapeuta como pasivo o no notar cambios."
+   },
+   {
+    "q": "¿Cuál de los siguientes NO aparece en el tema como factor relacionado con el abandono de la terapia?",
+    "o": [
+     "Percibir al terapeuta como demasiado directivo",
+     "Sentirse incompatible con el terapeuta",
+     "No notar un cambio significativo en su vida o problemas"
+    ],
+    "a": 0,
+    "x": "El tema relaciona el abandono con percibir al terapeuta como demasiado pasivo, no como demasiado directivo. Sentirse incompatible con él y no notar un cambio significativo en la vida o en los problemas sí figuran como factores asociados al abandono."
+   },
+   {
+    "q": "Un hombre acude a terapia porque se lo ha exigido el juez y dice: «Yo no tengo ningún problema, bebo como todos». Según el tema, ¿en qué etapa está y qué cabe esperar?",
+    "o": [
+     "Contemplativa, con alta probabilidad de abandono",
+     "Precontemplativa, con probable llegada a la terminación",
+     "Precontemplativa, con alta probabilidad de abandono"
+    ],
+    "a": 2,
+    "x": "No reconocer el problema y acudir por presión externa son rasgos de la etapa precontemplativa, y el tema indica que estas personas tienden a abandonar. Llegar a la terminación es lo esperable en la etapa contemplativa, cuando ya se reconoce el problema."
+   },
+   {
+    "q": "Según el tema, ¿qué caracteriza a la etapa contemplativa del modelo transteórico del cambio?",
+    "o": [
+     "Se reconoce el problema y puede sentirse ambivalencia",
+     "No se reconoce el problema y se acude por presión externa",
+     "El cambio ya se ha logrado y se trabaja en mantenerlo"
+    ],
+    "a": 0,
+    "x": "En la etapa contemplativa la persona reconoce que existe un problema, empieza a pensar seriamente en cambiar o siente ambivalencia: quiere cambiar, pero también teme hacerlo. No reconocer el problema y acudir por presión externa describe la etapa precontemplativa."
+   },
+   {
+    "q": "Según el tema, ¿qué factor minimiza la probabilidad de que una persona abandone la terapia?",
+    "o": [
+     "Que el terapeuta mantenga un papel pasivo",
+     "Una relación terapéutica de calidad",
+     "Que acuda presionada por su familia"
+    ],
+    "a": 1,
+    "x": "El último factor del tema es claro: una relación terapéutica de calidad minimiza la probabilidad de abandono. Un terapeuta percibido como pasivo y la presión externa, típica de la etapa precontemplativa, se asocian justo con lo contrario."
+   }
+  ]
+ },
+ {
+  "t": "Relación entre entrevistador y entrevistado",
+  "qs": [
+   {
+    "q": "Según el tema, ¿qué es lo que constituye propiamente la interacción en una entrevista?",
+    "o": [
+     "El intercambio de contenido verbal que se da entre ambos interlocutores",
+     "El flujo constante de información de ida y vuelta con retroalimentación continuada",
+     "El equilibrio entre la obtención de información y la implicación socioemocional"
+    ],
+    "a": 1,
+    "x": "El tema define la interacción como ese flujo de información de ida y vuelta que conlleva retroalimentación continuada. El equilibrio entre información e implicación socioemocional es otra idea: la diagonal que Acevedo y López proponen como ideal, no la definición de interacción."
+   },
+   {
+    "q": "Una psicóloga dedica toda la primera sesión a crear un clima muy cercano con el cliente, pero termina sin apenas datos sobre su problema. Según el modelo de Acevedo y López (1998), ¿qué ha ocurrido?",
+    "o": [
+     "Ha prevalecido el eje vertical sobre el horizontal y la entrevista pierde eficacia",
+     "Ha prevalecido el eje horizontal sobre el vertical y la entrevista pierde eficacia",
+     "Se ha situado en la diagonal ascendente, al dar prioridad inicial a la relación"
+    ],
+    "a": 0,
+    "x": "El eje vertical es la implicación socioemocional y el horizontal, los objetivos y la finalidad de la entrevista. Aquí manda lo socioemocional sin avance en la información, así que no hay equilibrio: la diagonal ascendente exige que ambos progresen a la vez."
+   },
+   {
+    "q": "¿A quién atribuye el tema la idea de que la entrevista clínica se produce siempre en una relación profesional basada en el respeto mutuo y en metas compartidas?",
+    "o": [
+     "A Murphy y Dillon",
+     "A Acevedo y López",
+     "A Sommers-Flanagan"
+    ],
+    "a": 2,
+    "x": "Lo del respeto mutuo y las metas compartidas en una relación profesional es de Sommers-Flanagan. Murphy y Dillon definen la entrevista clínica por el respeto y la reciprocidad, la inmediatez y la calidez, y Acevedo y López aportan el eje de coordenadas."
+   },
+   {
+    "q": "Según el tema, ¿cuál de estas conductas del clínico altera la asimetría de roles con el cliente?",
+    "o": [
+     "Facilitarle, porque lo pide, información profesional sobre un máster para su hijo",
+     "Escribir una carta recomendando al cliente para un puesto de trabajo",
+     "Aceptar la caja de bombones que te regala al saber que es tu cumpleaños"
+    ],
+    "a": 1,
+    "x": "Recomendar al cliente para un trabajo aparece en la lista de situaciones inadecuadas. En cambio, darle a petición suya la información profesional que tienes sobre un máster, o aceptar unos bombones por tu cumpleaños, figuran como adecuadas: no alteran la asimetría."
+   },
+   {
+    "q": "¿Cuál de estas situaciones NO altera la asimetría de roles entre clínico y cliente, según el tema?",
+    "o": [
+     "Al acabar la sesión, ir con el cliente a tomar un café a un bar cercano",
+     "Aceptar su invitación para celebrar una fiesta familiar en su restaurante",
+     "Llevarlo en coche, una noche de lluvia, a una parada que te pilla de paso"
+    ],
+    "a": 2,
+    "x": "Acercar al cliente en coche a una parada que te pilla de paso, de noche y lloviendo, aparece entre las situaciones adecuadas. Ir a tomar café juntos o celebrar una fiesta familiar en su restaurante sí rompen la asimetría y figuran como inadecuadas."
+   },
+   {
+    "q": "En el modelo relacional compartido, ¿qué papel se atribuye al cliente o paciente?",
+    "o": [
+     "El de experto en los procedimientos diagnósticos y las opciones terapéuticas",
+     "El de agente activo en el proceso de su propio malestar o enfermedad",
+     "El de informante cuya visión se subordina a la perspectiva técnica del clínico"
+    ],
+    "a": 1,
+    "x": "Este modelo exige una interacción activa porque considera al paciente un agente activo y quien de verdad vive el malestar, de ahí que se recoja también su perspectiva. Ser experto en diagnóstico y opciones terapéuticas corresponde al terapeuta, no al cliente."
+   },
+   {
+    "q": "Respecto a términos como «calidez» y «reciprocidad» en la entrevista clínica, ¿qué sostiene el tema?",
+    "o": [
+     "Que el reto es hacerlos compatibles con la profesionalidad, controlando el grado de amistad",
+     "Que son incompatibles con la profesionalidad y deben reservarse a las relaciones de amistad",
+     "Que deben primar sobre la asimetría de roles para que el cliente se sienta tratado como igual"
+    ],
+    "a": 0,
+    "x": "El tema reconoce que hay quien los ve incompatibles con la profesionalidad, pero plantea que el reto es precisamente hacerlos compatibles. Por eso el clínico debe aprender a controlar el grado de amistad con el cliente, sin renunciar a la asimetría de roles."
+   },
+   {
+    "q": "¿Cuál de las siguientes es una barrera física para la interacción en la entrevista?",
+    "o": [
+     "El nivel de desarrollo educativo-cultural del cliente",
+     "Las diferencias de edad entre entrevistador y entrevistado",
+     "La falta de un espacio que favorezca la confidencialidad"
+    ],
+    "a": 2,
+    "x": "Como barreras físicas el tema cita el ruido ambiental, la carencia de espacio que propicie la confidencialidad y los elementos presentes en el lugar. La edad y el nivel educativo-cultural también dificultan la comunicación, pero son barreras de los interlocutores, no del entorno."
+   },
+   {
+    "q": "¿Cuáles son los dos condicionantes específicos que el tema atribuye a la entrevista en intervención en crisis?",
+    "o": [
+     "La inestabilidad vital y emocional de la persona y la urgencia de intervenir de inmediato",
+     "La imposibilidad de garantizar la privacidad y la de mantener la confidencialidad absoluta",
+     "La gran diversidad de los clientes atendidos y su frecuente resistencia a colaborar"
+    ],
+    "a": 0,
+    "x": "El primero es que la persona no está en una situación vital y emocional estable, y el segundo, la propia emergencia, que exige intervenir y valorar rápido. Los problemas de privacidad y confidencialidad se asocian sobre todo al contexto judicial y penitenciario."
+   },
+   {
+    "q": "Un psicólogo debe entrevistar a un interno a petición de un juez. ¿Qué actitud recomienda el tema en este contexto?",
+    "o": [
+     "Calma y comprensión, sin entrar a detallar quién accederá al contenido",
+     "Absoluta franqueza sobre el objetivo, quién accede al contenido y su rol",
+     "Garantizarle la confidencialidad absoluta para favorecer su colaboración"
+    ],
+    "a": 1,
+    "x": "En el ámbito judicial a menudo no se puede asegurar la confidencialidad absoluta, así que se pide franqueza y sinceridad sobre el objetivo, quién accederá a la información y por qué, y sobre el propio rol. La calma y la comprensión son lo que el tema destaca para la intervención en crisis."
+   },
+   {
+    "q": "¿Cuál de estas pautas NO figura entre las normas básicas para promover la interacción positiva en entrevistas en ambientes judiciales o penitenciarios?",
+    "o": [
+     "Orientar el objetivo de la entrevista en función del delito cometido",
+     "Promover el contacto visual y la cercanía física con el cliente",
+     "Aumentar la autoconciencia sobre los propios prejuicios y sesgos"
+    ],
+    "a": 0,
+    "x": "Una de las normas dice justo lo contrario: el objetivo de la entrevista es independiente de las razones por las que el cliente está en prisión o en un contexto judicial. Promover el contacto visual y la cercanía, y vigilar prejuicios y sesgos, sí están en la lista."
+   },
+   {
+    "q": "Una psicóloga de 26 años va a entrevistar a un hombre de 72. Según el tema, ¿qué es lo más recomendable respecto a la diferencia de edad?",
+    "o": [
+     "No mencionarla para evitar que condicione la interacción desde el inicio",
+     "Compensarla adoptando un trato más técnico y formal durante la entrevista",
+     "Plantearla abiertamente desde el principio para que quede explicitada"
+    ],
+    "a": 2,
+    "x": "El tema propone un clima abierto en el que las diferencias queden explicitadas y aceptadas, por ejemplo diciendo «espero que nuestra diferencia de edad no sea un problema para usted». Callarla no la elimina, y un trato más técnico choca con la recomendación de evitar tecnicismos."
+   },
+   {
+    "q": "Según algunos estudios recogidos en el tema, ¿qué ocurre cuando una mujer es entrevistada por un hombre?",
+    "o": [
+     "Aporta más información si él se muestra cálido y cercano que si es frío y distante",
+     "Aporta menos información si él se muestra cálido y cercano que si es frío y distante",
+     "Se siente más cómoda si él se sienta a mayor distancia física que si lo hace enfrente"
+    ],
+    "a": 1,
+    "x": "Aunque resulte contraintuitivo, el tema indica que con un entrevistador cálido y cercano las mujeres tienden a dar menos información que con uno frío y distante. La preferencia por más distancia física se atribuye a los hombres; ellas parecen más cómodas con el entrevistador sentado enfrente."
+   },
+   {
+    "q": "En relación con las diferencias interraciales y étnicas, ¿qué subraya el tema sobre todo?",
+    "o": [
+     "Que el entrevistador vigile sus propios prejuicios para percibir al cliente como individuo",
+     "Que la entrevista la realice siempre un mediador entrenado de la misma etnia que el cliente",
+     "Que el entrevistador adapte sus expresiones al nivel de comprensión lingüística del cliente"
+    ],
+    "a": 0,
+    "x": "Lo que interesa resaltar es que el entrevistador esté atento a sus actitudes, prejuicios y estereotipos, porque pueden impedir ver al entrevistado como individuo particular. Los mediadores entrenados se mencionan para la distancia sociocultural como algo que puede hacer falta, no como norma fija."
+   },
+   {
+    "q": "Un entrevistador nota que las convicciones morales de su cliente le provocan rechazo. ¿Qué regla propone el tema para el entrevistador?",
+    "o": [
+     "Expresarle con autenticidad su desacuerdo para mantener la congruencia",
+     "Proponerle una preentrevista breve para explicarle normas y costumbres culturales",
+     "Preguntarse si está siendo objetivo y recordar que esos valores no son el objetivo"
+    ],
+    "a": 2,
+    "x": "La regla es preguntarse si se está siendo objetivo y recordar que el sistema de valores del cliente no es el objetivo de la entrevista. Expresarle el desacuerdo chocaría con evitar juicios de valor, y las preentrevistas breves sirven para aclarar normas culturales, no para gestionar el rechazo propio."
+   },
+   {
+    "q": "¿Qué diferencia el sesgo de primacía del efecto halo, según el tema?",
+    "o": [
+     "La primacía parte de un rasgo que llama la atención; el halo, de la primera impresión",
+     "La primacía parte de la primera impresión; el halo, de un rasgo que llama la atención",
+     "La primacía produce juicios negativos; el halo, en cambio, solo juicios positivos"
+    ],
+    "a": 1,
+    "x": "El sesgo de primacía es dejarse llevar por la primera impresión, mientras que el halo extiende a todo el comportamiento la valoración que induce un rasgo llamativo del entrevistado. Además, el tema aclara que esa valoración del halo puede ser positiva o negativa."
+   },
+   {
+    "q": "Según el tema, el sesgo confirmatorio consiste en la tendencia a...",
+    "o": [
+     "Prestar atención especial, o incluso única, a los datos que confirman nuestra valoración inicial",
+     "Reforzar sin darnos cuenta las respuestas del cliente que encajan con nuestra hipótesis",
+     "Atribuir al cliente nuestras propias valoraciones por identificarnos en exceso con él"
+    ],
+    "a": 0,
+    "x": "El tema lo define como prestar atención especial, e incluso única, a los datos que confirman nuestra valoración inicial. Atribuir al cliente nuestras valoraciones por identificarnos con él es proyección, y reforzar sin querer ciertas respuestas remite al efecto Greenspoon."
+   },
+   {
+    "q": "Un entrevistador que acaba de romper con su pareja atiende a un cliente que ha vivido una ruptura muy parecida y, influido por su experiencia, da por buenos sin más sus comentarios negativos sobre las mujeres. ¿Qué error ilustra el tema con este ejemplo?",
+    "o": [
+     "Sesgo de primacía",
+     "Efecto halo",
+     "Proyección"
+    ],
+    "a": 2,
+    "x": "Es proyección: al identificarse en exceso con el cliente, el entrevistador le atribuye sus propias valoraciones y estado de ánimo. No es efecto halo, porque no generaliza a partir de un rasgo llamativo del cliente, sino desde su propia experiencia personal."
+   },
+   {
+    "q": "Un terapeuta asiente y presta más atención cada vez que la paciente habla de su tristeza, y ella acaba centrando casi todo su discurso en ese tema. ¿Qué fenómeno ilustra?",
+    "o": [
+     "El efecto espejo",
+     "El efecto Greenspoon",
+     "La inmediatez o metacomunicación"
+    ],
+    "a": 1,
+    "x": "El efecto Greenspoon describe cómo la conducta verbal cambia según el refuerzo recibido, como asentimientos o atención, incluso sin que el hablante lo note. El efecto espejo es otra cosa: imitar de forma automática aspectos no verbales del interlocutor."
+   },
+   {
+    "q": "Según el tema, la calidez supone mantener un flujo constante de sentimientos positivos y de apertura hacia el cliente...",
+    "o": [
+     "Con independencia de las actitudes, sentimientos o acciones concretas que manifieste",
+     "Siempre que sus actitudes no choquen con los valores éticos del propio entrevistador",
+     "Durante las primeras sesiones, hasta que se haya consolidado un buen rapport"
+    ],
+    "a": 0,
+    "x": "La calidez exige ese flujo positivo aunque surjan situaciones con las que el entrevistador no esté de acuerdo, que no deben cambiar su consideración y respeto hacia el cliente como persona. Condicionarla a los propios valores contradice la aceptación incondicional."
+   },
+   {
+    "q": "¿Qué caracteriza específicamente a la inmediatez o metacomunicación?",
+    "o": [
+     "Que el entrevistador comparte con cautela experiencias propias para promover la empatía",
+     "Que el entrevistador verbaliza lo que piensa o siente hacia el entrevistado en ese momento",
+     "Que el entrevistador imita sin darse cuenta la conducta no verbal del entrevistado"
+    ],
+    "a": 1,
+    "x": "En la inmediatez, la verbalización se refiere a lo que el entrevistador está pensando o sintiendo hacia el entrevistado, y así este recibe feedback sobre el efecto que provoca en los demás. Compartir experiencias propias con cautela es la definición general de autorrevelación."
+   },
+   {
+    "q": "Dentro de la autenticidad, ¿qué significa que el entrevistador sea congruente?",
+    "o": [
+     "Que imite la conducta no verbal del cliente para que este se sienta comprendido",
+     "Que exprese de forma espontánea cualquier sentimiento que le despierte el cliente",
+     "Que su conducta verbal y no verbal coincidan con lo que estima mejor para el cliente"
+    ],
+    "a": 2,
+    "x": "Ser congruente es que lo verbal y lo no verbal no se contradigan y coincidan con lo que, como profesional, estima mejor para el cliente. La espontaneidad forma parte de la autenticidad, pero no equivale a soltar cualquier sentimiento: incluso la autorrevelación se hace con cautela."
+   },
+   {
+    "q": "Sobre el efecto espejo en la entrevista, ¿qué afirmación es correcta según el tema?",
+    "o": [
+     "Es una técnica deliberada que se aplica para generar rapport desde el principio",
+     "Suele ser automático y positivo, aunque el cliente puede creer que nos burlamos",
+     "Es poco habitual y solo aparece cuando ya existe un nivel de rapport muy alto"
+    ],
+    "a": 1,
+    "x": "El tema lo describe como muy común y automático, y por lo general positivo porque el cliente se siente comprendido, aunque advierte de que puede tomarlo como una burla. No aparece como técnica deliberada ni entre las técnicas para establecer rapport."
+   },
+   {
+    "q": "¿Qué distingue la empatía de la simpatía según el tema?",
+    "o": [
+     "La empatía permite ponerse en el lugar del cliente aunque no nos agrade como persona",
+     "La empatía supone un compromiso afectivo-personal con el cliente",
+     "La empatía exige compartir los sentimientos del cliente para comprenderlos"
+    ],
+    "a": 0,
+    "x": "Empatizar es ser capaz de ponerse en el lugar del otro aunque no nos agrade ni nos inclinemos afectivamente hacia él. El compromiso afectivo-personal define la simpatía, y la empatía comprende los sentimientos del cliente sin necesidad de compartirlos."
+   },
+   {
+    "q": "En un clima de seguridad, una terapeuta le señala a su cliente que su manera de contestar a su pareja parece avivar las discusiones. ¿Qué tipo de respuesta empática utiliza?",
+    "o": [
+     "Una respuesta empática de validación",
+     "Una respuesta limitada o contextual",
+     "Una pregunta empática dirigida al cliente"
+    ],
+    "a": 1,
+    "x": "Las respuestas limitadas o contextuales señalan actitudes o comportamientos problemáticos dentro de un entorno seguro. La validación, en cambio, se limita a reflejar sentimientos, como en «Entiendo que te fastidie perder el autobús», y la pregunta empática se la hace el propio entrevistador."
+   },
+   {
+    "q": "¿Cuál de las siguientes NO figura entre las habilidades asociadas a la empatía?",
+    "o": [
+     "Tolerar la ambigüedad en el discurso del cliente",
+     "Ser receptivo a ideas y emociones ajenas",
+     "Formular inferencias rápidas sobre el cliente"
+    ],
+    "a": 2,
+    "x": "El tema asocia a la empatía la tolerancia a la ambigüedad, evitar inferencias prematuras, la escucha atenta y abierta y la receptividad a ideas y emociones ajenas. Lanzarse a inferir deprisa es justo lo contrario de lo que se pide."
+   },
+   {
+    "q": "¿Cuál de los siguientes NO se menciona como característica de un alto nivel de rapport?",
+    "o": [
+     "La coincidencia en el sistema de valores",
+     "La atención e implicación mutua entre ambos",
+     "La coordinación y sincronía comportamental"
+    ],
+    "a": 0,
+    "x": "El alto rapport se caracteriza por atención e implicación mutua, actitud positiva y calidez, y coordinación y sincronía comportamental. Compartir valores no es requisito; de hecho, el tema recuerda que el sistema de valores del cliente no es el objetivo de la entrevista."
+   },
+   {
+    "q": "Nada más sentarse, la psicóloga le pregunta al cliente si le ha costado encontrar la consulta y comenta el día de lluvia que hace. ¿Qué técnica para establecer rapport está usando?",
+    "o": [
+     "Saludo y presentación",
+     "Reconocer incertidumbre o nerviosismo",
+     "Charla informal inicial"
+    ],
+    "a": 2,
+    "x": "La charla informal inicial es una breve conversación no clínica sobre el clima, la llegada o la comodidad, que reduce la tensión sin perder el encuadre profesional. El saludo y presentación consiste en presentarse con nombre y rol profesional."
+   },
+   {
+    "q": "En una entrevista estructurada y cerrada, ¿qué recomienda el tema para que no se resienta el rapport?",
+    "o": [
+     "Suplir con lenguaje no verbal lo que el verbal no permite, como mirar a los ojos",
+     "Intercalar autorrevelaciones que compensen la rigidez del formato de preguntas",
+     "Alternar con preguntas abiertas aunque se pierda parte de la estandarización"
+    ],
+    "a": 0,
+    "x": "Las entrevistas estructuradas y cerradas amenazan el rapport, y la salida que propone el tema es compensar con lo no verbal: mirar a los ojos, escuchar mientras responde y anotar lo menos posible. No plantea romper el formato con preguntas abiertas ni recurrir a la autorrevelación."
+   },
+   {
+    "q": "¿Cuál de estas figura entre las estrategias de mantenimiento del rapport, y no entre las técnicas para establecerlo?",
+    "o": [
+     "El ajuste de formalidad (tuteo o usted)",
+     "La ubicación y disposición física",
+     "El manejo de contenidos sensibles"
+    ],
+    "a": 2,
+    "x": "Como estrategias de mantenimiento el tema cita la escucha activa, la clarificación, el resumen, el manejo de contenidos sensibles y la atención al lenguaje no verbal. El ajuste de formalidad y la ubicación física son técnicas para establecer el rapport desde el inicio."
+   }
+  ]
+ },
+ {
+  "t": "Habilidades del proceso terapéutico",
+  "qs": [
+   {
+    "q": "Según el tema, ¿por qué la reestructuración es una habilidad básica del terapeuta sea cual sea su modelo terapéutico?",
+    "o": [
+     "Porque modificar primero la conducta acaba cambiando el significado que la persona da a sus experiencias.",
+     "Porque cambiar el significado que la persona da a una situación suele producir cambios emocionales y conductuales.",
+     "Porque es una técnica nacida en el modelo cognitivo que el resto de los modelos ha ido incorporando."
+    ],
+    "a": 1,
+    "x": "Toda terapia busca cambiar cómo la persona interpreta sus experiencias, y cambiar ese significado suele producir cambios emocionales y conductuales; por eso es transversal a los modelos. Partir de la conducta invierte la secuencia que plantea el tema."
+   },
+   {
+    "q": "El tema enumera varios nombres, cada uno propio de algún modelo de psicoterapia, que aluden a realizar cambios de significado en terapia. ¿Cuál NO figura entre ellos?",
+    "o": [
+     "Normalización",
+     "Redefinición",
+     "Aclaración"
+    ],
+    "a": 0,
+    "x": "La lista recoge reestructuración cognitiva, redefinición, construcción y deconstrucción, confrontación, interpretación, aclaración y refutación. Normalizar aparece en el tema, pero como paso para manejar situaciones difíciles como el abandono o las preguntas sobre la vida privada."
+   },
+   {
+    "q": "Un terapeuta se centra en detectar las ideas y conductas del paciente que le dificultan o impiden lograr sus metas y propósitos más básicos. Según el tema, ¿con qué autor y técnica se corresponde este planteamiento?",
+    "o": [
+     "Con Beck, cuya técnica asociada es la reestructuración cognitiva.",
+     "Con Beck, cuya técnica asociada es la argumentación o refutación.",
+     "Con Ellis, cuya técnica asociada es la argumentación o refutación."
+    ],
+    "a": 2,
+    "x": "Definir lo irracional por cómo interfiere en las metas, la supervivencia y la felicidad es propio de Ellis, que trabaja con argumentación o refutación. Beck habla de cogniciones negativas o bloqueantes sobre uno mismo, el contexto/tiempo y los demás, y su técnica es la reestructuración cognitiva."
+   },
+   {
+    "q": "¿Cuál de las siguientes NO es una de las cuatro formas de pensamiento irracional que detalla Ellis?",
+    "o": [
+     "Baja tolerancia a la frustración",
+     "Depreciación global de la valía personal",
+     "Distorsión sobre el contexto y el tiempo"
+    ],
+    "a": 2,
+    "x": "Ellis detalla demandas o exigencias, catastrofismos, baja tolerancia a la frustración y depreciación o condena global de la valía personal. Las creencias distorsionadas sobre el contexto/tiempo pertenecen al planteamiento de Beck, así que esa es la intrusa."
+   },
+   {
+    "q": "Ante un estudiante que se considera «del montón» porque se pone muy nervioso en los exámenes, el terapeuta pregunta: «¿Por qué ves normal ponerse nervioso en un examen y no ves normal que las personas no controlemos los nervios?». ¿Qué análisis está haciendo?",
+    "o": [
+     "Lógico, porque examina los tipos de inferencias que utiliza.",
+     "Empírico, porque contrasta su idea con la evidencia disponible.",
+     "Pragmático, porque le muestra lo poco útil que le resulta su idea."
+    ],
+    "a": 0,
+    "x": "La pregunta pone en evidencia una incoherencia en su razonamiento: normaliza los nervios, pero no el hecho de no controlarlos. Eso es revisar inferencias, es decir, análisis lógico; no le pide pruebas, como el empírico, ni se centra en las consecuencias prácticas, como el pragmático."
+   },
+   {
+    "q": "El terapeuta le dice al mismo estudiante: «Dices que siempre te pones nervioso en los exámenes. ¿Cuánto tiempo dura ese “siempre” mientras haces el examen?». ¿Qué tipo de análisis es?",
+    "o": [
+     "Análisis lógico",
+     "Análisis pragmático",
+     "Análisis empírico"
+    ],
+    "a": 2,
+    "x": "Con esa pregunta el paciente tiene que valorar si dispone de evidencia que apoye ese «siempre», y eso define el análisis empírico. Puede parecer lógico por atacar una generalización, pero no examina inferencias: contrasta la idea con los hechos."
+   },
+   {
+    "q": "Otra pregunta al estudiante es: «¿Por qué has elegido decirte algo a ti mismo que te gusta tan poco?». Según el tema, ¿qué busca este tipo de análisis?",
+    "o": [
+     "Que valore si dispone de pruebas que sostengan esa creencia.",
+     "Que se dé cuenta de las consecuencias prácticas de mantenerla.",
+     "Que detecte los saltos de inferencia que hay en esa creencia."
+    ],
+    "a": 1,
+    "x": "Esta pregunta pertenece al análisis pragmático, que sirve para que la persona advierta las consecuencias prácticas de mantener su creencia, aquí el daño que se hace. Buscar pruebas correspondería al análisis empírico y revisar inferencias, al lógico."
+   },
+   {
+    "q": "En la propuesta de actuación ante un paciente impuntual que anula citas a última hora, ¿qué paso sigue inmediatamente a la confrontación?",
+    "o": [
+     "Hacer «pruebas de realidad» comparando sesiones puntuales con otras incompletas.",
+     "Establecer nuevas normas, como reducir el tiempo de espera o pedir justificantes.",
+     "Evaluar la situación antes de la sesión para comprobar si sus motivos son ciertos."
+    ],
+    "a": 0,
+    "x": "El orden es exponer la situación, evaluarla antes de la sesión, confrontar, hacer pruebas de realidad y, por último, establecer nuevas normas. Las normas llegan al final, una vez confirmado el incumplimiento, y no justo después de confrontar."
+   },
+   {
+    "q": "Un paciente sigue llegando tarde pese a haberlo hablado. Tras confirmar el incumplimiento, la psicóloga reduce el tiempo de espera de 15 a 10 minutos, pide justificantes de las faltas y fija cuántas faltas supondrán la baja. ¿Qué paso aplica?",
+    "o": [
+     "Confrontar",
+     "Pruebas de realidad",
+     "Establecer nuevas normas"
+    ],
+    "a": 2,
+    "x": "Reducir el tiempo de espera, pedir justificantes y estipular un número de faltas para la baja son medidas del último paso, que se aplica tras confirmar el incumplimiento. Confrontar consiste en exponer la situación tal como sucede cuando aparecen excusas, sin fijar reglas nuevas."
+   },
+   {
+    "q": "Para pacientes que se retrasan de forma sistemática, el tema propone establecer rutinas nuevas. ¿Cuál de estas ideas NO aparece entre ellas?",
+    "o": [
+     "Buscar distracciones por si llega antes de tiempo",
+     "Fijarse el objetivo de llegar con cierta antelación",
+     "Programar sus citas en la primera hora del día"
+    ],
+    "a": 2,
+    "x": "Las ideas del tema son rutinas para la hora previa, alarmas, calcular el tiempo de preparación y transporte, buscar distracciones por si llega antes, llegar con antelación y el contrato conductual. Mover la cita a primera hora no figura; lo de las distracciones, aunque choque, sí."
+   },
+   {
+    "q": "Un paciente comunica que deja la terapia en contra del criterio de su psicólogo. ¿Qué respuesta se ajusta a la propuesta de actuación del tema?",
+    "o": [
+     "«¿No le parece que sería mejor esperar un poco antes de decidirlo?»",
+     "«Debe tener paciencia: las mejoras llegan si espera unas semanas.»",
+     "«Entiendo que, desde su punto de vista, dejarlo le parezca razonable.»"
+    ],
+    "a": 2,
+    "x": "Ponerse en su lugar y normalizar su decisión es uno de los pasos propuestos. Responder con otra pregunta del tipo «¿no le parece…?» y dar respuestas cerradas como «debe esperar para ver mejoras» son justo lo que el tema dice que no hay que hacer."
+   },
+   {
+    "q": "En la propuesta ante un paciente que quiere abandonar el tratamiento, ¿qué paso precede directamente al establecimiento de objetivos parciales y limitación del tiempo?",
+    "o": [
+     "Señalar la importancia de cambiar de punto de vista con información más precisa.",
+     "Retomar de forma breve y precisa la exposición del problema y cómo actúa el tratamiento.",
+     "Argumentar con ejemplos y comparaciones cercanas para consolidar los argumentos."
+    ],
+    "a": 1,
+    "x": "Tras concretar la queja, normalizar y señalar la importancia de cambiar de punto de vista, se retoma brevemente el problema y la forma de actuar del tratamiento; después llegan los objetivos parciales. Los ejemplos y comparaciones vienen más tarde, para reforzar esas argumentaciones."
+   },
+   {
+    "q": "Una paciente hace comentarios y gestos indirectos que podrían ser insinuaciones, aunque el terapeuta no está seguro. Según la propuesta de actuación, ¿qué debe hacer en primer lugar?",
+    "o": [
+     "Extinguir esos comentarios y mantener el rol profesional, por ejemplo tratándola de usted.",
+     "Preguntarle directamente qué quiere decir, sin mostrarse dubitativo ni cauteloso.",
+     "Señalar con firmeza que no cabe otra relación que la estrictamente profesional."
+    ],
+    "a": 0,
+    "x": "Cuando hay dudas, el primer paso es extinguir los comentarios y mantener el rol profesional, y el «usted» actúa como facilitador. Preguntar directamente es el recurso siguiente si eso no funciona, y señalar con firmeza la imposibilidad de otra relación llega más adelante."
+   },
+   {
+    "q": "Tras varios comentarios de una paciente, el terapeuta le dice: «Hace un momento me ha dicho que me considera atractivo y que le gustaría que nos viéramos fuera de las sesiones tomando una cerveza, ¿es así?». ¿Qué paso de la propuesta está aplicando?",
+    "o": [
+     "Preguntar directamente para esclarecer las insinuaciones y afrontarlas con firmeza.",
+     "Recordar los roles terapeuta-paciente fijados desde la primera sesión.",
+     "Parafrasear sus mismas palabras para esclarecer la situación y no malinterpretarla."
+    ],
+    "a": 2,
+    "x": "El terapeuta repite casi literalmente lo que ella ha dicho y pide confirmación: es el parafraseo, que sirve para esclarecer la situación y evitar malinterpretaciones. La pregunta directa sería del tipo «¿qué quiere decir con que hay una relación especial entre nosotros?», sin devolverle sus palabras."
+   },
+   {
+    "q": "Si con un paciente que manifiesta interés personal por su terapeuta fallan todas las estrategias anteriores, ¿qué contempla el tema?",
+    "o": [
+     "Derivarlo a otro profesional explicitando las razones: el compromiso de buscar lo mejor para él.",
+     "Derivarlo a otro profesional sin detallar los motivos, para no generarle nuevos problemas.",
+     "Recordarle de nuevo los roles establecidos hasta que el interés desaparezca por extinción."
+    ],
+    "a": 0,
+    "x": "La derivación se contempla como último recurso y exige explicitar claramente las razones, presentándola como compromiso del psicólogo con lo mejor para el paciente. Ocultar los motivos no encaja: la norma de no generarle nuevos problemas no implica callar las razones."
+   },
+   {
+    "q": "Un paciente pregunta a su psicóloga si tiene pareja. Ella responde: «Es normal que sienta curiosidad por alguien con quien va a trabajar, pero…». ¿Qué paso de la propuesta de actuación está aplicando?",
+    "o": [
+     "Identificar la función que tiene para el paciente preguntar por su vida privada.",
+     "Normalizar, resaltando lo lógico del interés por alguien con quien se va a trabajar.",
+     "Cuestionar la conveniencia y recordar las condiciones de la relación terapéutica."
+    ],
+    "a": 1,
+    "x": "Resaltar la normalidad del interés y la curiosidad por la persona con la que se va a trabajar es el paso de normalizar. Ese «pero…» abre la puerta al siguiente, cuestionar la conveniencia y recordar las condiciones de la relación, que todavía no se ha dado."
+   },
+   {
+    "q": "Al cuestionar la utilidad de la información privada que le pide un paciente, ¿qué debe dejar claro el psicólogo según el tema?",
+    "o": [
+     "Que esa información supone una distracción en la terapia y no le ayuda.",
+     "Que no puede revelar ningún dato personal, como su edad o si tiene hijos.",
+     "Que su pregunta cumple una función que analizarán juntos en la sesión."
+    ],
+    "a": 0,
+    "x": "El tema indica dejar claro que esa información distrae y no ayuda, y recomendar ceñirse al plan de trabajo. No plantea una prohibición absoluta de revelar datos: el propio ejemplo admite que quizá no importe decir la edad o si se tienen hijos."
+   },
+   {
+    "q": "¿Cuál de estas medidas NO forma parte de las precauciones de seguridad tomadas de antemano ante posibles conductas agresivas?",
+    "o": [
+     "Mantener una distancia de seguridad equivalente a la longitud de los brazos.",
+     "Retirar del alcance objetos punzantes, como tijeras, o contundentes, como vasos.",
+     "Sentarse junto al paciente, sin mesa de por medio, para transmitir cercanía."
+    ],
+    "a": 2,
+    "x": "El tema pide justo lo contrario: disponer una mesa entre terapeuta y paciente si es necesario. La distancia equivalente a la longitud de los brazos y la retirada de objetos punzantes o contundentes sí son medidas de seguridad previas."
+   },
+   {
+    "q": "Durante la escucha activa con un paciente que muestra signos de ansiedad y una tensión creciente, ¿qué advierte el tema?",
+    "o": [
+     "Que conviene acortar la conversación para no prolongar su activación.",
+     "Que el razonamiento lógico puede ser contraproducente en la esfera emocional.",
+     "Que hay que impedir el desahogo para que la tensión no siga escalando."
+    ],
+    "a": 1,
+    "x": "En plena esfera emocional, razonar con lógica puede volverse en contra. Además, el tema propone lo contrario de las otras dos pautas: mantener y prolongar la conversación y dar opción a desahogarse con un tono sosegado, sin perder de vista el manejo del tiempo."
+   },
+   {
+    "q": "En plena sesión, un paciente cuestiona con hostilidad las opiniones y la forma de trabajar de su terapeuta. Según el tema, ¿cómo debe actuar el terapeuta?",
+    "o": [
+     "No responder al ataque, dándole el beneficio de la duda y una explicación adaptativa.",
+     "Tolerarlo sin intervenir, ya que es una agresividad funcional útil para el desahogo.",
+     "Explicarle las consecuencias, como ante una amenaza verbal que no es inminente."
+    ],
+    "a": 0,
+    "x": "Ante el cuestionamiento, la pauta es no responder a los ataques, con beneficio de la duda y explicación adaptativa. No basta con tolerarlo: cuestionar figura entre las conductas intolerables, las que requieren actuación del terapeuta."
+   },
+   {
+    "q": "Un paciente grita en sesión. El terapeuta le dice: «Podemos, si quiere, dejar la sesión aquí y retomarla el próximo día, cuando esté más calmado. Pero si continúa gritando, no podré seguir trabajando con usted». ¿Qué pauta para establecer límites aplica?",
+    "o": [
+     "Explicar qué comportamiento es inadecuado y por qué lo es.",
+     "Hacer cumplir las consecuencias que se habían establecido.",
+     "Dar alternativas de elección indicando a qué lleva cada una."
+    ],
+    "a": 2,
+    "x": "Le plantea dos caminos y anticipa a qué conduce cada uno: es dar alternativas de elección. Explicar qué comportamiento es inadecuado sería algo como «percibo que está usted levantando mucho la voz…», y hacer cumplir las consecuencias vendría después, si sigue gritando."
+   },
+   {
+    "q": "Ante un riesgo físico real, el tema solo admite el uso de violencia en legítima defensa. ¿Qué condiciones exige?",
+    "o": [
+     "Que no haya provocación previa, que sea la única forma de evitar el daño y que este sea proporcional.",
+     "Que no haya provocación previa, que se hayan anunciado antes las consecuencias y que el daño sea proporcional.",
+     "Que haya una amenaza verbal previa, que sea la única forma de evitar el daño y que este sea proporcional."
+    ],
+    "a": 0,
+    "x": "La legítima defensa exige que la agresión no sea fruto de una provocación previa, que defenderse sea la única manera de evitar el daño y que el daño causado sea proporcional al que se quiere evitar. Anunciar consecuencias forma parte de poner límites, no de la legítima defensa."
+   },
+   {
+    "q": "Según el tema, ¿qué hace posible restablecer el diálogo tras un episodio de agresividad en sesión?",
+    "o": [
+     "Que la agresividad consume recursos y la fatiga reduce la tensión, devolviendo el control racional.",
+     "Que el razonamiento lógico del terapeuta saca al paciente de la esfera emocional en que se encuentra.",
+     "Que, ante una respuesta directiva con instrucciones claras, el paciente acaba recuperando la calma."
+    ],
+    "a": 0,
+    "x": "La agresividad gasta recursos físicos y psicológicos, y la fatiga reduce progresivamente la tensión, de modo que se recupera el control racional. El razonamiento lógico no es la clave: el propio tema advierte de que puede ser contraproducente en la esfera emocional."
+   },
+   {
+    "q": "Ante un paciente con conductas autolíticas, ¿cuál es el primer paso de la propuesta de actuación?",
+    "o": [
+     "Reconocer su sufrimiento y mostrarle un apoyo incondicional, confiando en resolver la situación.",
+     "Identificar la peligrosidad real de la situación y, si el riesgo es inminente, avisar a urgencias.",
+     "Obtener su compromiso temporal de no realizar conductas autolíticas y de contactar al terapeuta."
+    ],
+    "a": 0,
+    "x": "El primer paso es reconocer el sufrimiento y la dificultad de la situación con apoyo incondicional, y establecer confianza en su resolución. Valorar la peligrosidad real tienta por ser lo más urgente, pero el tema lo sitúa en segundo lugar, y el compromiso temporal en el tercero."
+   },
+   {
+    "q": "¿Cuál de estas pautas NO se ajusta a las consideraciones adicionales del tema ante conductas autolíticas?",
+    "o": [
+     "Evitar mostrar entendimiento de esos pensamientos para no reforzarlos.",
+     "Identificar siempre algún aspecto positivo o alguna posibilidad de acción.",
+     "No mostrar miedo ni inseguridad sobre cómo manejar la situación."
+    ],
+    "a": 0,
+    "x": "El tema pide lo contrario: mostrar entendimiento de las condiciones dolorosas y transmitir que esos pensamientos son lógicos. Buscar algún aspecto positivo o posibilidad de acción y no mostrar miedo ni inseguridad sí forman parte de las consideraciones."
+   },
+   {
+    "q": "La terapeuta pide a un paciente con ideas suicidas que escriba qué consecuencias tendría su muerte para él y para sus allegados, y que elabore una lista de «razones para vivir». ¿Qué paso está aplicando?",
+    "o": [
+     "Compromiso temporal del paciente por escrito",
+     "Análisis de pros y contras del suicidio",
+     "Establecer actuaciones para casos de urgencia"
+    ],
+    "a": 1,
+    "x": "Analizar por escrito las consecuencias para él y sus personas próximas y elaborar un listado de razones para vivir es el análisis de pros y contras del suicidio. El compromiso temporal también puede ir por escrito, pero consiste en no realizar conductas autolíticas durante un tiempo y contactar con el terapeuta."
+   },
+   {
+    "q": "Según el tema, la entrevista cognitiva de Geiselman et al. (1984) surgió para suplir la carencia formativa del personal policial con el objetivo de...",
+    "o": [
+     "Detectar si testigos y sospechosos mienten al relatar lo ocurrido en un crimen.",
+     "Obtener la información de los testigos en menos tiempo que un interrogatorio.",
+     "Aumentar la cantidad y calidad de la información que dan los implicados en un crimen."
+    ],
+    "a": 2,
+    "x": "Su objetivo es incrementar la cantidad y la calidad de la información que aportan las personas implicadas en un crimen. Reducir el tiempo de aplicación fue la razón de ser de la versión modificada de 2005, no de la original."
+   },
+   {
+    "q": "¿En qué dos principios se basa la entrevista cognitiva?",
+    "o": [
+     "En la reconstrucción cognitiva del contexto y en el cambio de perspectiva.",
+     "En la codificación específica y en la transferencia del control al testigo.",
+     "En la codificación específica y en el carácter multicomponente del trazo de memoria."
+    ],
+    "a": 2,
+    "x": "Sus dos principios son la codificación específica y que el trazo de memoria es multicomponente. La reconstrucción del contexto y el cambio de perspectiva son dos de sus cuatro técnicas mnemónicas, y transferir el control al testigo llegó después, con la versión revisada."
+   },
+   {
+    "q": "La técnica de transferir el control de la entrevista al testigo se introdujo por primera vez en...",
+    "o": [
+     "La entrevista cognitiva original de Geiselman et al. (1984).",
+     "La entrevista cognitiva revisada de Fisher y Geiselman (1992).",
+     "La entrevista cognitiva modificada de Davis, McMahon y Greenwood (2005)."
+    ],
+    "a": 1,
+    "x": "Fisher y Geiselman refinaron la entrevista en 1992 añadiendo dinámicas sociales y comunicativas, entre ellas transferir el control al testigo, y la llamaron revisada. La modificada de 2005 también la incluye, pero la mantuvo de la versión anterior; no la introdujo."
+   },
+   {
+    "q": "¿Qué cambio introdujo la entrevista cognitiva modificada respecto a la original para poder aplicarse en menos tiempo?",
+    "o": [
+     "Eliminó las dinámicas sociales y comunicativas y conservó las cuatro técnicas mnemónicas.",
+     "Sustituyó las dos últimas técnicas mnemónicas por dos intentos de recuerdo en orden temporal.",
+     "Sustituyó la reconstrucción del contexto por dos intentos de recuerdo en orden inverso."
+    ],
+    "a": 1,
+    "x": "La versión de Davis, McMahon y Greenwood mantuvo la reconstrucción del contexto y la recuperación de todos los detalles, y cambió recordar en diferente orden y cambio de perspectiva por dos intentos de recuerdo en orden temporal. Las dinámicas sociales y comunicativas se conservaron."
+   }
+  ]
+ }
+]
