@@ -28,6 +28,12 @@ ok(!$('end').hidden && $('end-detail').querySelector('.love-inline'), 'resultado
 ok(document.querySelectorAll('.burst').length === 6, 'lluvias de corazones: ' + document.querySelectorAll('.burst').length + ' (rachas 3, 5, 10, 15, 20 y final)');
 ok(JSON.parse(localStorage.getItem('hhss-falladas')).length === 5 && JSON.parse(localStorage.getItem('hhss-mejor'))[2] > 8, 'falladas y mejor nota guardadas en el navegador');
 ok([...$('wrong-list').querySelectorAll('.why')].filter(p => p.textContent).length === 5, 'explicaciones en la lista de falladas');
+$('mix').click();
+const per = EXAMS.map((_, e) => run.items.filter(it => it.e === e).length);
+ok(run.label === 'Examen' && run.items.length === 30 && new Set(run.items.map(it => it.e + '-' + it.i)).size === 30 && per.every(n => n >= 3),
+   'examen: 30 preguntas distintas de los 7 temas, reparto ' + per.join(' / '));
+while ($('end').hidden) { $('q-opts').querySelector('.opt').click(); $('next').click(); }
+ok($('end-temas').children.length === 7 && !$('end-temas').hidden, 'examen: nota por tema → ' + [...$('end-temas').children].map(li => li.lastChild.textContent).join(', '));
 const p = document.createElement('pre'); p.id = 'RESULT'; p.textContent = r.join('\n'); document.body.append(p);
 </script>'''
 

@@ -104,6 +104,11 @@ h2{font:600 1.25rem/1.2 var(--f-display);margin:0;text-wrap:balance}
 .of{font:600 1.5rem var(--f-display);color:var(--muted)}
 .detail{margin:0;font-size:1.05rem}
 .row{display:flex;flex-wrap:wrap;gap:.6rem}
+.temas{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+.temas li{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:.55rem .8rem;background:var(--surface);border:1px solid var(--line);border-radius:10px}
+.temas span{min-width:0}
+.temas b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.temas .pass b{color:var(--ok)} .temas .fail b{color:var(--bad)}
 .wrong{margin:0;padding-left:1.3rem;display:grid;gap:1rem}
 .wrong li{display:grid;gap:.2rem}
 .wrong p{margin:0}
@@ -131,7 +136,7 @@ footer{color:var(--muted);font-size:.9rem;text-align:center;padding-top:.5rem}
       <p class="sig">— Gustavo ♥</p>
     </aside>
     <div class="quick">
-      <button class="action" id="mix"><span class="a-title">Mezcla aleatoria</span><span class="a-sub">30 preguntas de todo el temario</span></button>
+      <button class="action" id="mix"><span class="a-title">Examen</span><span class="a-sub">30 preguntas de los 7 temas, repartidas como en el examen</span></button>
       <button class="action alt" id="review"><span class="a-title">Repasar falladas</span><span class="a-sub" id="review-sub"></span></button>
     </div>
     <label class="toggle"><input type="checkbox" id="shuffle"> Barajar el orden de las preguntas dentro de cada tema</label>
@@ -160,6 +165,7 @@ footer{color:var(--muted);font-size:.9rem;text-align:center;padding-top:.5rem}
     <p class="eyebrow" id="end-label"></p>
     <div class="score"><span class="grade" id="end-grade"></span><span class="of">/ 10</span></div>
     <p class="detail" id="end-detail"></p>
+    <ul class="temas" id="end-temas"></ul>
     <div class="row">
       <button class="primary" id="again">Repetir</button>
       <button class="secondary" id="redo-wrong">Repasar las falladas</button>
@@ -319,8 +325,12 @@ function startExam(e) {
   start(`Tema ${e + 1}`, items, () => startExam(e), e);
 }
 function startMix() {
-  const all = EXAMS.flatMap((ex, e) => ex.qs.map((_, i) => ({ e, i })));
-  start('Mezcla aleatoria', shuffle(all).slice(0, 30), startMix);
+  // ponytail: reparto proporcional al tamaño de cada tema (3 o 5 por tema); la que falta, al azar
+  const pools = EXAMS.map((ex, e) => shuffle(ex.qs.map((_, i) => ({ e, i }))));
+  const total = pools.reduce((n, p) => n + p.length, 0);
+  const items = pools.flatMap(p => p.splice(0, Math.floor(30 * p.length / total)));
+  items.push(...shuffle(pools.flat()).slice(0, 30 - items.length));
+  start('Examen', shuffle(items), startMix);
 }
 function startReview() {
   const items = shuffle([...failed].map(id => { const [e, i] = id.split('-').map(Number); return { e, i }; }));
@@ -410,6 +420,20 @@ function finish() {
   const tail = run.wrong.length ? ' Abajo tienes las que fallaste, cada una con su explicación.' : ' No has fallado ninguna.';
   weave($('end-detail'), `${run.ok} de ${total} correctas: ${verdict}.${tail}`, draw(END.find(([min]) => grade >= min)[1]));
   if (grade >= 7) hearts(24);
+
+  // nota por tema cuando la ronda mezcla temas
+  const temas = [...new Set(run.items.map(it => it.e))].sort((a, b) => a - b);
+  $('end-temas').hidden = temas.length < 2;
+  $('end-temas').replaceChildren(...temas.map(e => {
+    const n = run.items.filter(it => it.e === e).length;
+    const good = n - run.wrong.filter(it => it.e === e).length;
+    const li = document.createElement('li');
+    li.className = good / n >= 0.5 ? 'pass' : 'fail';
+    li.innerHTML = '<span></span><b></b>';
+    li.firstChild.textContent = `Tema ${e + 1} · ${EXAMS[e].t}`;
+    li.lastChild.textContent = `${good} de ${n}`;
+    return li;
+  }));
 
   const list = $('wrong-list');
   list.replaceChildren(...run.wrong.map(({ e, i }, n) => {
